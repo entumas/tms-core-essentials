@@ -194,6 +194,7 @@ function tcres_settings_fields_render_hero_usage(): void {
 	$option   = TCRES_OPTION_NAME;
 	$fields   = array(
 		'disable_pretitle'    => __( 'Pretitle', 'tms-core-essentials' ),
+		'disable_title'       => __( 'Title', 'tms-core-essentials' ),
 		'disable_subtitle'    => __( 'Subtitle', 'tms-core-essentials' ),
 		'disable_description' => __( 'Description', 'tms-core-essentials' ),
 		'disable_buttons'     => __( 'Buttons', 'tms-core-essentials' ),
@@ -224,7 +225,7 @@ function tcres_settings_fields_render_hero_usage(): void {
 	?>
 	<details class="tcres-settings-usage">
 		<summary><?php esc_html_e( 'Usage', 'tms-core-essentials' ); ?></summary>
-		<p><?php esc_html_e( 'Print the hero on the frontend (auto-detects singular posts and taxonomy archives). Includes the title. Background uses Featured video when set (with featured/term image as poster when available), otherwise the featured image (posts) or term featured image:', 'tms-core-essentials' ); ?></p>
+		<p><?php esc_html_e( 'Print the hero on the frontend (auto-detects singular posts and taxonomy archives). The title uses the Hero Title field when it has content, otherwise the post or term title. Background uses Featured video when set (with featured/term image as poster when available), otherwise the featured image (posts) or term featured image:', 'tms-core-essentials' ); ?></p>
 		<pre><code><?php echo esc_html( $example ); ?></code></pre>
 		<ul>
 			<li>
@@ -259,6 +260,7 @@ function tcres_settings_fields_render_hero_usage(): void {
 		<p class="description">
 			<?php esc_html_e( 'Meta keys:', 'tms-core-essentials' ); ?>
 			<code>tcres_hero_pretitle</code>
+			<code>tcres_hero_title</code>
 			<code>tcres_hero_subtitle</code>
 			<code>tcres_hero_description</code>
 			<code>tcres_hero_buttons</code>

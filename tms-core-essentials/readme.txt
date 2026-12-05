@@ -4,7 +4,7 @@ Tags: security, performance, privacy, administration, frontend functionalities
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.2.0
+Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -61,6 +61,12 @@ To build from source: clone the repository, open the project root in Prepros, th
 
 
 == Changelog ==
+
+= 1.3.0 =
+* TWEAK: Hero: show the metabox in the classic editor just below the title, before the content.
+* FIX: Admin WYSIWYG: make the Code tab textarea full width in Hero and Subtitle editors.
+* NEW: Hero: optional Title field, hidden in the editor by default. When it has content, the frontend hero prints it instead of the post or term title.
+* TWEAK: Hero buttons: put Select link first, use the same link labels as WordPress, and separate custom classes from the link fields.
 
 = 1.2.0 =
 * FIX: Hide login error messages: replace only login and password-recovery errors that reveal whether the account exists. Empty fields, expired reset links, mismatched passwords, and registration validation keep WordPress's own message.

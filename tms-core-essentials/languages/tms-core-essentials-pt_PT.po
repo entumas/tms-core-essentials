@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: TMS Core Essentials\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-11 16:28+0000\n"
-"PO-Revision-Date: 2026-11-25 13:03+0000\n"
+"PO-Revision-Date: 2026-12-05 17:21+0000\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese (Portugal)\n"
 "Language: pt_PT\n"
@@ -156,7 +156,7 @@ msgstr "Nome do action hook do seu tema ou plugin."
 msgid "Active"
 msgstr "Ativo"
 
-#: includes/modules/fields/hero.php:309
+#: includes/modules/fields/hero.php:313
 msgid "Add button"
 msgstr "Adicionar botão"
 
@@ -172,7 +172,7 @@ msgstr ""
 "Adicione uma classe de animação no mesmo elemento que .tcres-modal e abra-o "
 "a partir de qualquer acionador com data-tcres-modal-open."
 
-#: includes/settings/content/admin.php:600
+#: includes/settings/content/admin.php:607
 msgid ""
 "Adds a drag handle on the admin list to reorder items by menu_order for the "
 "selected post types."
@@ -180,7 +180,7 @@ msgstr ""
 "Adiciona uma pega de arrastar na lista de administração para reordenar itens "
 "por menu_order nos tipos de conteúdo selecionados."
 
-#: includes/settings/content/admin.php:698
+#: includes/settings/content/admin.php:705
 msgid ""
 "Adds a drag handle on the terms list and an Order field on the term edit "
 "screen for the selected taxonomies."
@@ -188,13 +188,13 @@ msgstr ""
 "Adiciona uma pega de arrastar na lista de termos e um campo Ordem no ecrã de "
 "edição do termo para as taxonomias selecionadas."
 
-#: includes/settings/content/admin.php:911
+#: includes/settings/content/admin.php:918
 msgid "Adds a Duplicate action on the admin list for the selected post types."
 msgstr ""
 "Adiciona uma ação Duplicar na lista de administração para os tipos de "
 "conteúdo selecionados."
 
-#: includes/settings/content/fields.php:347
+#: includes/settings/content/fields.php:349
 msgid ""
 "Adds a featured image field on term screens. Useful for taxonomy archives "
 "and modules such as Hero."
@@ -202,7 +202,7 @@ msgstr ""
 "Adiciona um campo de imagem de destaque nos ecrãs de termos. Útil para "
 "arquivos de taxonomia e módulos como Hero."
 
-#: includes/settings/content/fields.php:432
+#: includes/settings/content/fields.php:434
 msgid ""
 "Adds a featured video field on post and term screens. When set, Hero uses "
 "this video as the background (featured/term image becomes the poster when "
@@ -212,7 +212,7 @@ msgstr ""
 "definido, o Hero usa este vídeo como fundo (a imagem de destaque/do termo "
 "torna-se o poster quando disponível)."
 
-#: includes/settings/content/fields.php:323
+#: includes/settings/content/fields.php:325
 msgid ""
 "Adds a field to enter extra CSS classes. Classes are applied to the frontend "
 "body tag on singular posts and taxonomy archives."
@@ -243,7 +243,7 @@ msgstr ""
 "Adiciona um helper de mapa do site HTML no frontend configurável neste "
 "painel. Imprima com tcres_sitemap_get() ou o shortcode [tcres-sitemap]."
 
-#: includes/settings/content/fields.php:484
+#: includes/settings/content/fields.php:486
 msgid ""
 "Adds a Hero with title, featured image or featured video (posts), pretitle, "
 "subtitle, description (WYSIWYG) and repeatable link buttons for posts and "
@@ -269,7 +269,7 @@ msgstr ""
 "Adiciona uma caixa de seleção obrigatória da política de privacidade nos "
 "formulários selecionados."
 
-#: includes/settings/content/fields.php:458
+#: includes/settings/content/fields.php:460
 msgid ""
 "Adds a subtitle WYSIWYG in the main editor area for posts, and on term "
 "screens (no media button; primary toolbar only)."
@@ -278,7 +278,7 @@ msgstr ""
 "nos ecrãs de termos (sem botão de multimédia; apenas a barra de ferramentas "
 "principal)."
 
-#: includes/settings/content/admin.php:580
+#: includes/settings/content/admin.php:587
 msgid ""
 "Adds an image column to the selected post type list tables in the admin."
 msgstr ""
@@ -402,14 +402,14 @@ msgid "All public custom fields (exclude keys starting with _)"
 msgstr ""
 "Todos os campos personalizados públicos (exclui chaves que começam por _)"
 
-#: includes/settings/content/admin.php:921
+#: includes/settings/content/admin.php:928
 msgid ""
 "Allow SVG files in the Media Library. Uploaded SVGs are always sanitized."
 msgstr ""
 "Permitir ficheiros SVG na Biblioteca de Multimédia. Os SVG carregados são "
 "sempre sanitizados."
 
-#: includes/settings/content/admin.php:920
+#: includes/settings/content/admin.php:927
 msgid "Allow SVG uploads"
 msgstr "Permitir carregamentos SVG"
 
@@ -582,7 +582,7 @@ msgstr ""
 "Secção de blog sob uma página âncora (0 = página de artigos das definições "
 "de Leitura)."
 
-#: includes/settings/content/fields.php:322
+#: includes/settings/content/fields.php:324
 #: includes/modules/fields/bodyclass.php:69
 #: includes/modules/fields/bodyclass.php:128
 #: includes/modules/fields/bodyclass.php:151
@@ -609,7 +609,7 @@ msgstr ""
 "Os botões retroceder e avançar do navegador sincronizam os separadores via "
 "popstate e hashchange."
 
-#: includes/modules/fields/hero.php:350
+#: includes/modules/fields/hero.php:354
 msgid "Button"
 msgstr "Botão"
 
@@ -631,8 +631,8 @@ msgstr ""
 "páginas. is-loading vai neste botão enquanto carrega a página seguinte. A "
 "grelha mostra também o seu estado de carregamento."
 
-#: includes/settings/content/fields.php:199
-#: includes/modules/fields/hero.php:288
+#: includes/settings/content/fields.php:200
+#: includes/modules/fields/hero.php:292
 msgid "Buttons"
 msgstr "Botões"
 
@@ -718,7 +718,7 @@ msgstr ""
 "Classes: tcres-svg-icon svg-icon svg-icon-inline (se for inline) svg-icon-"
 "{icon-id}."
 
-#: includes/settings/content/admin.php:396
+#: includes/settings/content/admin.php:403
 msgid "Clean admin bar"
 msgstr "Limpar barra de administração"
 
@@ -744,7 +744,7 @@ msgstr "Fecha o .tcres-modal mais próximo (fundo, botão ×, Cancelar, etc.)."
 msgid "Collapse"
 msgstr "Recolher"
 
-#: includes/settings/content/admin.php:457
+#: includes/settings/content/admin.php:464
 msgid "Columns by post type"
 msgstr "Colunas por tipo de conteúdo"
 
@@ -756,11 +756,11 @@ msgstr ""
 "Combine-o com .is-full-screen para um painel em ecrã inteiro com as mesmas "
 "classes de animação."
 
-#: includes/modules/privacy/privacy-consent.php:213
+#: includes/modules/privacy/privacy-consent.php:252
 msgid "Comment Submission Failure"
 msgstr "Falha ao enviar o comentário"
 
-#: includes/settings/option.php:170 includes/settings/content/privacy.php:560
+#: includes/settings/option.php:171 includes/settings/content/privacy.php:560
 msgid "Comments"
 msgstr "Comentários"
 
@@ -826,7 +826,7 @@ msgstr "Copiado"
 msgid "Copy link"
 msgstr "Copiar ligação"
 
-#: includes/settings/content/admin.php:836
+#: includes/settings/content/admin.php:843
 msgid "Copy options"
 msgstr "Opções de cópia"
 
@@ -866,7 +866,7 @@ msgid "Custom"
 msgstr "Personalizado"
 
 #: includes/modules/fields/bodyclass.php:90
-#: includes/modules/fields/hero.php:374
+#: includes/modules/fields/hero.php:389
 msgid "Custom classes"
 msgstr "Classes personalizadas"
 
@@ -888,7 +888,7 @@ msgstr "Campos personalizados"
 msgid "Custom login page"
 msgstr "Página de início de sessão personalizada"
 
-#: includes/settings/content/admin.php:322
+#: includes/settings/content/admin.php:329
 msgid "Custom node IDs"
 msgstr "IDs de nós personalizados"
 
@@ -904,7 +904,7 @@ msgstr ""
 msgid "Custom URL"
 msgstr "URL personalizado"
 
-#: includes/settings/option.php:173
+#: includes/settings/option.php:174
 msgid "Customize"
 msgstr "Personalizar"
 
@@ -942,8 +942,8 @@ msgstr ""
 msgid "Default template"
 msgstr "Modelo predefinido"
 
-#: includes/settings/content/fields.php:198
-#: includes/modules/fields/hero.php:431
+#: includes/settings/content/fields.php:199
+#: includes/modules/fields/hero.php:447
 msgid "Description"
 msgstr "Descrição"
 
@@ -965,19 +965,19 @@ msgstr "Desativar o editor de blocos para %s"
 msgid "Disable block editor for widgets"
 msgstr "Desativar o editor de blocos para os widgets"
 
-#: includes/settings/content/admin.php:389
+#: includes/settings/content/admin.php:396
 msgid "Disable comments"
 msgstr "Desativar comentários"
 
-#: includes/settings/content/admin.php:353
+#: includes/settings/content/admin.php:360
 msgid "Disable features"
 msgstr "Desativar funcionalidades"
 
-#: includes/settings/content/admin.php:364
+#: includes/settings/content/admin.php:371
 msgid "Disable features options"
 msgstr "Opções de desativação"
 
-#: includes/settings/content/fields.php:205
+#: includes/settings/content/fields.php:206
 msgid ""
 "Disable fields in the Hero editor. Existing values still print on the "
 "frontend."
@@ -1010,19 +1010,19 @@ msgstr ""
 msgid "Disable frontend JS"
 msgstr "Desativar JS do frontend"
 
-#: includes/settings/content/admin.php:126
+#: includes/settings/content/admin.php:127
 msgid "Disable Gutenberg"
 msgstr "Desativar Gutenberg"
 
-#: includes/settings/content/admin.php:138
+#: includes/settings/content/admin.php:143
 msgid "Disable Gutenberg options"
 msgstr "Opções para desativar o Gutenberg"
 
-#: includes/settings/content/admin.php:369
+#: includes/settings/content/admin.php:376
 msgid "Disable post types"
 msgstr "Desativar tipos de conteúdo"
 
-#: includes/settings/content/admin.php:379
+#: includes/settings/content/admin.php:386
 msgid "Disable taxonomies"
 msgstr "Desativar taxonomias"
 
@@ -1042,7 +1042,7 @@ msgstr ""
 "Desativa os scripts e estilos de emojis no frontend, na administração, no "
 "editor de blocos, no RSS, no e-mail e no editor clássico."
 
-#: includes/settings/content/admin.php:370
+#: includes/settings/content/admin.php:377
 msgid ""
 "Disables selected post type admin screens and redirects their frontend URLs "
 "to the homepage."
@@ -1050,7 +1050,7 @@ msgstr ""
 "Desativa os ecrãs de administração dos tipos de conteúdo selecionados e "
 "redireciona os respetivos URLs frontend para a página inicial."
 
-#: includes/settings/content/admin.php:380
+#: includes/settings/content/admin.php:387
 msgid ""
 "Disables selected taxonomy admin screens and redirects their frontend "
 "archives to the homepage."
@@ -1082,12 +1082,12 @@ msgstr "Não pesquisar em campos personalizados"
 msgid "Do you need help?"
 msgstr "Precisa de ajuda?"
 
-#: includes/settings/content/admin.php:784
+#: includes/settings/content/admin.php:791
 msgid "Draft"
 msgstr "Rascunho"
 
-#: includes/settings/content/admin.php:599
-#: includes/settings/content/admin.php:697
+#: includes/settings/content/admin.php:606
+#: includes/settings/content/admin.php:704
 #: includes/modules/admin/terms-list.php:88
 #: includes/modules/admin/posts-list.php:93
 msgid "Drag to reorder"
@@ -1097,7 +1097,7 @@ msgstr "Arraste para reordenar"
 msgid "Duplicate"
 msgstr "Duplicar"
 
-#: includes/settings/content/admin.php:910
+#: includes/settings/content/admin.php:917
 msgid "Duplicate posts"
 msgstr "Duplicar artigos"
 
@@ -1107,7 +1107,7 @@ msgstr "Duplicar artigos"
 msgid "Duplicate “%s”"
 msgstr "Duplicar “%s”"
 
-#: includes/settings/content/admin.php:824
+#: includes/settings/content/admin.php:831
 msgid "Duplicated post"
 msgstr "Artigo duplicado"
 
@@ -1297,7 +1297,7 @@ msgstr "Scripts externos"
 msgid "Extra CSS class(es). The nav always includes tcres-breadcrumbs."
 msgstr "Classe(s) CSS adicionais. O nav inclui sempre tcres-breadcrumbs."
 
-#: includes/settings/content/fields.php:244
+#: includes/settings/content/fields.php:245
 msgid "Extra CSS class(es). The wrapper always includes tcres-hero."
 msgstr "Classe(s) CSS adicionais. O contentor inclui sempre tcres-hero."
 
@@ -1322,27 +1322,27 @@ msgstr "ID da página do Facebook"
 msgid "Fallback taxonomy (default: post_tag)."
 msgstr "Taxonomia de recurso (predefinida: post_tag)."
 
-#: includes/settings/content/admin.php:869
+#: includes/settings/content/admin.php:876
 #: includes/modules/fields/term-image.php:150
 #: includes/modules/fields/term-image.php:170
 msgid "Featured image"
 msgstr "Imagem de destaque"
 
-#: includes/settings/content/admin.php:579
+#: includes/settings/content/admin.php:586
 msgid "Featured image column"
 msgstr "Coluna da imagem de destaque"
 
-#: includes/settings/content/fields.php:346
+#: includes/settings/content/fields.php:348
 msgid "Featured image for terms"
 msgstr "Imagem de destaque para termos"
 
-#: includes/settings/content/fields.php:248
+#: includes/settings/content/fields.php:249
 msgid "Featured image size name (default: full), or [width, height]."
 msgstr ""
 "Nome do tamanho da imagem de destaque (predefinido: full), ou [width, height]"
 "."
 
-#: includes/settings/content/fields.php:431
+#: includes/settings/content/fields.php:433
 #: includes/modules/fields/featured-video.php:252
 #: includes/modules/fields/featured-video.php:305
 #: includes/modules/fields/featured-video.php:325
@@ -1354,7 +1354,7 @@ msgid "Field modules"
 msgstr "Módulos de campos"
 
 #: includes/settings/navigation.php:32 includes/settings/content/fields.php:131
-#: includes/settings/content/fields.php:203
+#: includes/settings/content/fields.php:204
 msgid "Fields"
 msgstr "Campos"
 
@@ -1424,7 +1424,7 @@ msgstr "Rodapé"
 msgid "Footer selector"
 msgstr "Seletor do rodapé"
 
-#: includes/modules/security/security.php:60
+#: includes/modules/security/security.php:102
 msgid "Forbidden"
 msgstr "Proibido"
 
@@ -1614,9 +1614,9 @@ msgstr "Olá, preciso de mais informação sobre os vossos produtos/serviços."
 msgid "Helpers"
 msgstr "Auxiliares"
 
-#: includes/settings/content/fields.php:483
-#: includes/modules/fields/hero.php:481 includes/modules/fields/hero.php:516
-#: includes/modules/fields/hero.php:552
+#: includes/settings/content/fields.php:485
+#: includes/modules/fields/hero.php:538 includes/modules/fields/hero.php:616
+#: includes/modules/fields/hero.php:657
 msgid "Hero"
 msgstr "Hero"
 
@@ -1628,7 +1628,7 @@ msgstr "Ocultar termos de taxonomia vazios"
 msgid "Hide login error messages"
 msgstr "Ocultar mensagens de erro de início de sessão"
 
-#: includes/settings/content/admin.php:397
+#: includes/settings/content/admin.php:404
 msgid ""
 "Hides selected admin bar nodes per user role, including custom node IDs."
 msgstr ""
@@ -1700,7 +1700,7 @@ msgstr "Aceito a %s."
 msgid "I accept the [privacy_policy]."
 msgstr "Aceito a [privacy_policy]."
 
-#: includes/modules/privacy/privacy-consent.php:354
+#: includes/modules/privacy/privacy-consent.php:403
 msgid "I accept the privacy policy."
 msgstr "Aceito a política de privacidade."
 
@@ -1734,7 +1734,7 @@ msgstr "ID do anexo de imagem."
 msgid "Image size"
 msgstr "Tamanho da imagem"
 
-#: includes/settings/content/fields.php:287
+#: includes/settings/content/fields.php:289
 msgid "Image size name (default: full), or [width, height]."
 msgstr "Nome do tamanho da imagem (predefinido: full), ou [width, height]."
 
@@ -1907,7 +1907,7 @@ msgstr "Atributo title da ligação"
 msgid "Link styled as a button. Optional: class, title, blank=\"yes\"."
 msgstr "Ligação com estilo de botão. Opcional: class, title, blank=\"yes\"."
 
-#: includes/modules/fields/hero.php:357
+#: includes/modules/fields/hero.php:364
 msgid "Link text"
 msgstr "Texto da ligação"
 
@@ -1954,7 +1954,7 @@ msgstr ""
 msgid "Login"
 msgstr "Início de sessão"
 
-#: includes/modules/security/security.php:28
+#: includes/modules/security/security.php:22
 msgid "Login failed. Check your credentials and try again."
 msgstr ""
 "Falha no início de sessão. Verifique as suas credenciais e tente novamente."
@@ -1967,7 +1967,7 @@ msgstr "Página de início de sessão"
 msgid "Logout redirect"
 msgstr "Redirecionamento ao terminar sessão"
 
-#: includes/settings/content/fields.php:387
+#: includes/settings/content/fields.php:389
 msgid "Loop playback. Default: false."
 msgstr "Reprodução em ciclo. Predefinido: false."
 
@@ -1984,7 +1984,7 @@ msgstr "Mais baixo = mais suave / mais pesado (predefinido 0.05)."
 msgid "Mail"
 msgstr "Correio"
 
-#: includes/settings/content/admin.php:590
+#: includes/settings/content/admin.php:597
 msgid ""
 "Makes selected list columns sortable for each post type (author and taxonomy "
 "columns)."
@@ -2024,7 +2024,7 @@ msgstr "Ordem do menu"
 msgid "Messenger"
 msgstr "Messenger"
 
-#: includes/settings/content/admin.php:858
+#: includes/settings/content/admin.php:865
 msgid "Meta"
 msgstr "Meta"
 
@@ -2034,8 +2034,8 @@ msgstr "Chave meta que armazena um grupo de campos."
 
 #: includes/settings/content/content.php:338
 #: includes/settings/content/fields.php:181
-#: includes/settings/content/fields.php:299
-#: includes/settings/content/fields.php:405
+#: includes/settings/content/fields.php:301
+#: includes/settings/content/fields.php:407
 msgid "Meta key:"
 msgstr "Chave meta:"
 
@@ -2048,7 +2048,7 @@ msgstr "Chaves meta"
 msgid "Meta keys to read from $_POST. Nonce is derived from the first element."
 msgstr "Chaves meta a ler de $_POST. O nonce deriva-se do primeiro elemento."
 
-#: includes/settings/content/fields.php:260
+#: includes/settings/content/fields.php:261
 msgid "Meta keys:"
 msgstr "Chaves meta:"
 
@@ -2093,7 +2093,7 @@ msgstr "Movimento"
 msgid "Move up when the footer is visible"
 msgstr "Subir quando o rodapé estiver visível"
 
-#: includes/settings/content/fields.php:383
+#: includes/settings/content/fields.php:385
 msgid ""
 "Mute audio. Default: true when autoplay is on (required by browsers), "
 "otherwise false."
@@ -2121,7 +2121,7 @@ msgstr ""
 "desativado em Extras, a listagem fica na primeira página impressa pelo PHP. "
 "Esta versão não copia os filtros para o URL."
 
-#: includes/settings/option.php:171
+#: includes/settings/option.php:172
 msgid "New content"
 msgstr "Novo conteúdo"
 
@@ -2129,24 +2129,24 @@ msgstr "Novo conteúdo"
 msgid "No custom post types with a UI were found."
 msgstr "Não foram encontrados tipos de conteúdo personalizados com interface."
 
-#: includes/settings/content/admin.php:288
+#: includes/settings/content/admin.php:295
 msgid "No editable roles were found."
 msgstr "Não foram encontrados papéis editáveis."
 
 #: includes/settings/content/content.php:409
-#: includes/settings/content/admin.php:164
-#: includes/settings/content/admin.php:179
-#: includes/settings/content/admin.php:418
-#: includes/settings/content/admin.php:459
-#: includes/settings/content/admin.php:518
-#: includes/settings/content/admin.php:794
+#: includes/settings/content/admin.php:140
+#: includes/settings/content/admin.php:186
+#: includes/settings/content/admin.php:425
+#: includes/settings/content/admin.php:466
+#: includes/settings/content/admin.php:525
+#: includes/settings/content/admin.php:801
 #: includes/settings/content/fields.php:74
 msgid "No eligible post types were found."
 msgstr "Não foram encontrados tipos de conteúdo elegíveis."
 
 #: includes/settings/content/content.php:503
-#: includes/settings/content/admin.php:221
-#: includes/settings/content/admin.php:621
+#: includes/settings/content/admin.php:228
+#: includes/settings/content/admin.php:628
 #: includes/settings/content/fields.php:100
 msgid "No eligible taxonomies were found."
 msgstr "Não foram encontradas taxonomias elegíveis."
@@ -2168,7 +2168,7 @@ msgstr "Sem parâmetros."
 msgid "No public custom post types are registered."
 msgstr "Não há tipos de conteúdo personalizados públicos registados."
 
-#: includes/settings/content/admin.php:741
+#: includes/settings/content/admin.php:748
 msgid "No roles with upload permission were found."
 msgstr "Não foram encontrados papéis com permissão de carregamento."
 
@@ -2176,7 +2176,7 @@ msgstr "Não foram encontrados papéis com permissão de carregamento."
 msgid "No searchable post types were found."
 msgstr "Não foram encontrados tipos de conteúdo pesquisáveis."
 
-#: includes/settings/content/admin.php:477
+#: includes/settings/content/admin.php:484
 msgid "No sortable columns available for this post type."
 msgstr "Não há colunas ordenáveis disponíveis para este tipo de conteúdo."
 
@@ -2236,7 +2236,7 @@ msgstr "Número de itens (predefinição das definições, máx. 12)."
 msgid "On a button: modal id (#my-modal) or selector to open on click."
 msgstr "Num botão: id do modal (#my-modal) ou seletor a abrir ao clique."
 
-#: includes/settings/content/fields.php:267
+#: includes/settings/content/fields.php:269
 msgid ""
 "On taxonomy archives, the image comes from Featured image for terms when "
 "that module is enabled for the taxonomy."
@@ -2244,11 +2244,11 @@ msgstr ""
 "Nos arquivos de taxonomia, a imagem vem de Imagem de destaque para termos "
 "quando esse módulo está ativado para a taxonomia."
 
-#: includes/settings/content/admin.php:661
+#: includes/settings/content/admin.php:668
 msgid "On the frontend, query terms with that meta key:"
 msgstr "No frontend, consulte os termos com essa chave meta:"
 
-#: includes/settings/content/admin.php:330
+#: includes/settings/content/admin.php:337
 msgid "One admin bar node ID per line, or separated by commas."
 msgstr ""
 "Um ID de nó da barra de administração por linha, ou separado por vírgulas."
@@ -2265,7 +2265,7 @@ msgstr ""
 msgid "One key per line, or separated by commas."
 msgstr "Uma chave por linha, ou separadas por vírgulas."
 
-#: includes/settings/content/admin.php:767
+#: includes/settings/content/admin.php:774
 msgid ""
 "Only roles that can already upload media are listed. SVG sanitization is "
 "always enabled and cannot be turned off."
@@ -2281,9 +2281,9 @@ msgstr "Apenas chaves meta específicas"
 msgid "Open chat options"
 msgstr "Abrir opções do chat"
 
-#: includes/modules/fields/hero.php:390
-msgid "Open in new tab"
-msgstr "Abrir num novo separador"
+#: includes/modules/fields/hero.php:386
+msgid "Open link in a new tab"
+msgstr "Abrir hiperligação num novo separador"
 
 #: includes/settings/content/extras.php:86
 msgid ""
@@ -2293,11 +2293,11 @@ msgstr ""
 "Bibliotecas de terceiros opcionais incluídas. Ative apenas o que o seu tema "
 "precisa; o plugin não as inicializa."
 
-#: includes/settings/content/fields.php:291
+#: includes/settings/content/fields.php:293
 msgid "Optional CSS class for the img element."
 msgstr "Classe CSS opcional para o elemento img."
 
-#: includes/settings/content/fields.php:367
+#: includes/settings/content/fields.php:369
 msgid "Optional CSS class for the video element."
 msgstr "Classe CSS opcional para o elemento video."
 
@@ -2328,20 +2328,20 @@ msgid "Optional post ID (defaults to the current post)."
 msgstr "ID de publicação opcional (predefinição: a publicação atual)."
 
 #: includes/settings/content/content.php:334
-#: includes/settings/content/fields.php:252
-#: includes/settings/content/fields.php:397
+#: includes/settings/content/fields.php:253
+#: includes/settings/content/fields.php:399
 msgid "Optional post ID (defaults to the current singular post)."
 msgstr "ID de publicação opcional (predefinição: a publicação singular atual)."
 
 #: includes/settings/content/fields.php:177
-#: includes/settings/content/fields.php:256
-#: includes/settings/content/fields.php:295
-#: includes/settings/content/fields.php:401
+#: includes/settings/content/fields.php:257
+#: includes/settings/content/fields.php:297
+#: includes/settings/content/fields.php:403
 msgid "Optional term ID (defaults to the current taxonomy archive term)."
 msgstr ""
 "ID de termo opcional (predefinição: o termo do arquivo de taxonomia atual)."
 
-#: includes/settings/content/fields.php:371
+#: includes/settings/content/fields.php:373
 msgid "Optional video attributes:"
 msgstr "Atributos de vídeo opcionais:"
 
@@ -2509,7 +2509,7 @@ msgid ""
 msgstr ""
 "Analisa uma string de data e formata-a com o locale do WordPress (wp_date)."
 
-#: includes/settings/content/admin.php:785
+#: includes/settings/content/admin.php:792
 msgid "Pending review"
 msgstr "Pendente de revisão"
 
@@ -2555,7 +2555,7 @@ msgstr "Formato de saída PHP. Se vazio, usa Definições → Geral."
 msgid "Pixels between the button and the footer when lifting."
 msgstr "Pixéis entre o botão e o rodapé ao elevá-lo."
 
-#: includes/settings/content/fields.php:391
+#: includes/settings/content/fields.php:393
 msgid "Play inline on mobile. Default: true."
 msgstr "Reproduzir em linha no telemóvel. Predefinição: true."
 
@@ -2608,19 +2608,19 @@ msgstr "Slugs de tipos de conteúdo excluídos por predefinição."
 #: includes/settings/content/content.php:398
 #: includes/settings/content/content.php:846
 #: includes/settings/content/content.php:1170
-#: includes/settings/content/admin.php:177
-#: includes/settings/content/admin.php:416
-#: includes/settings/content/admin.php:516
-#: includes/settings/content/admin.php:792
+#: includes/settings/content/admin.php:184
+#: includes/settings/content/admin.php:423
+#: includes/settings/content/admin.php:523
+#: includes/settings/content/admin.php:799
 #: includes/settings/content/fields.php:59
 msgid "Post types"
 msgstr "Tipos de conteúdo"
 
-#: includes/settings/content/admin.php:563
+#: includes/settings/content/admin.php:570
 msgid "Posts list"
 msgstr "Lista de publicações"
 
-#: includes/settings/content/admin.php:574
+#: includes/settings/content/admin.php:581
 msgid "Posts list options"
 msgstr "Opções da lista de publicações"
 
@@ -2661,11 +2661,11 @@ msgstr ""
 " em, ligações, etc.)."
 
 #: includes/settings/content/fields.php:196
-#: includes/modules/fields/hero.php:407
+#: includes/modules/fields/hero.php:411
 msgid "Pretitle"
 msgstr "Pré-título"
 
-#: includes/settings/content/fields.php:236
+#: includes/settings/content/fields.php:237
 msgid "Pretitle tag: p (default), div or span."
 msgstr "Etiqueta do pré-título: p (predefinição), div ou span."
 
@@ -2763,7 +2763,7 @@ msgstr ""
 "preenchidos por afinidade de taxonomia e depois publicações aleatórias. O "
 "shortcode não tem atributos e usa sempre as definições do painel:"
 
-#: includes/settings/content/fields.php:282
+#: includes/settings/content/fields.php:284
 msgid ""
 "Print the featured image for the current taxonomy archive term (or a "
 "specific term ID):"
@@ -2771,24 +2771,26 @@ msgstr ""
 "Imprime a imagem de destaque do termo do arquivo de taxonomia atual (ou de "
 "um ID de termo específico):"
 
-#: includes/settings/content/fields.php:362
+#: includes/settings/content/fields.php:364
 msgid "Print the featured video for the current post/term (or a specific ID):"
 msgstr ""
 "Imprime o vídeo de destaque da publicação/termo atual (ou de um ID "
 "específico):"
 
-#: includes/settings/content/fields.php:227
+#: includes/settings/content/fields.php:228
 msgid ""
 "Print the hero on the frontend (auto-detects singular posts and taxonomy "
-"archives). Includes the title. Background uses Featured video when set (with "
-"featured/term image as poster when available), otherwise the featured image "
-"(posts) or term featured image:"
+"archives). The title uses the Hero Title field when it has content, "
+"otherwise the post or term title. Background uses Featured video when set "
+"(with featured/term image as poster when available), otherwise the featured "
+"image (posts) or term featured image:"
 msgstr ""
-"Imprime o hero no frontend (deteta automaticamente publicações singulares e "
-"arquivos de taxonomia). Inclui o título. O fundo usa o vídeo de destaque "
-"quando definido (com a imagem de destaque/do termo como poster quando "
-"disponível); caso contrário, a imagem de destaque (publicações) ou a imagem "
-"de destaque do termo:"
+"Imprime o hero no frontend (deteta automaticamente artigos individuais e "
+"arquivos de taxonomia). O título usa o campo Título do Hero quando tem "
+"conteúdo; caso contrário, o título do artigo ou do termo. O fundo usa o "
+"vídeo de destaque se estiver definido (com a imagem de destaque ou do termo "
+"como poster quando disponível), caso contrário a imagem de destaque "
+"(artigos) ou a imagem de destaque do termo:"
 
 #: includes/settings/navigation.php:34
 msgid "Privacy and forms"
@@ -2806,11 +2808,11 @@ msgstr "Aviso de privacidade"
 msgid "privacy policy"
 msgstr "política de privacidade"
 
-#: includes/settings/content/admin.php:786
+#: includes/settings/content/admin.php:793
 msgid "Private"
 msgstr "Privado"
 
-#: includes/modules/security/security.php:59
+#: includes/modules/security/security.php:101
 msgid "Proxy access is not allowed."
 msgstr "O acesso por proxy não é permitido."
 
@@ -2831,7 +2833,7 @@ msgstr ""
 "de termo do visitante só podem usar esta lista. O scope não fica limitado "
 "por ela."
 
-#: includes/settings/content/admin.php:787
+#: includes/settings/content/admin.php:794
 msgid "Published"
 msgstr "Publicado"
 
@@ -2927,7 +2929,7 @@ msgstr "Tipos de conteúdo para conteúdo relacionado"
 msgid "Related content taxonomies to display"
 msgstr "Taxonomias de conteúdo relacionado a mostrar"
 
-#: includes/modules/fields/hero.php:352
+#: includes/modules/fields/hero.php:356
 msgid "Remove button"
 msgstr "Remover botão"
 
@@ -2972,7 +2974,7 @@ msgstr "Remover manifesto WLW"
 msgid "Remove WordPress version"
 msgstr "Remover versão do WordPress"
 
-#: includes/settings/content/admin.php:390
+#: includes/settings/content/admin.php:397
 msgid ""
 "Removes comments from the admin, admin bar, and frontend for all post types."
 msgstr ""
@@ -3051,10 +3053,12 @@ msgid "Replace video"
 msgstr "Substituir vídeo"
 
 #: includes/settings/content/security.php:20
-msgid "Replaces login and password recovery errors that reveal whether the account exists."
+msgid ""
+"Replaces login and password recovery errors that reveal whether the account "
+"exists."
 msgstr ""
-"Substitui os erros de início de sessão e de recuperação de palavra-passe "
-"que revelam se a conta existe."
+"Substitui os erros de início de sessão e de recuperação de palavra-passe que "
+"revelam se a conta existe."
 
 #: includes/settings/content/developers.php:820
 msgid "Required on the root element of the card."
@@ -3413,10 +3417,6 @@ msgstr "Segurança e desempenho"
 msgid "Security options"
 msgstr "Opções de segurança"
 
-#: includes/modules/fields/hero.php:382
-msgid "Select"
-msgstr "Selecionar"
-
 #: includes/modules/content/related-content.php:751
 msgid "Select a post"
 msgstr "Selecionar uma publicação"
@@ -3433,6 +3433,10 @@ msgstr "Selecionar vídeo de destaque"
 #: includes/modules/fields/term-image.php:132
 msgid "Select image"
 msgstr "Selecionar imagem"
+
+#: includes/modules/fields/hero.php:361
+msgid "Select link"
+msgstr "Selecionar ligação"
 
 #: includes/modules/content/related-content.php:745
 msgid "Select posts to display:"
@@ -3452,14 +3456,14 @@ msgstr ""
 msgid "Select video"
 msgstr "Selecionar vídeo"
 
-#: includes/settings/content/admin.php:206
+#: includes/settings/content/admin.php:213
 msgid ""
 "Selected post type admin screens and frontend URLs redirect to the homepage."
 msgstr ""
 "Os ecrãs de administração e URLs frontend dos tipos de conteúdo selecionados "
 "redirecionam para a página inicial."
 
-#: includes/settings/content/admin.php:268
+#: includes/settings/content/admin.php:275
 msgid ""
 "Selected taxonomy admin screens and frontend archives redirect to the "
 "homepage."
@@ -3569,7 +3573,7 @@ msgstr "Mostrar início"
 msgid "Show list bullets"
 msgstr "Mostrar marcadores de lista"
 
-#: includes/settings/content/fields.php:375
+#: includes/settings/content/fields.php:377
 msgid ""
 "Show native controls. Default: true when autoplay is off, false when "
 "autoplay is on."
@@ -3713,7 +3717,7 @@ msgstr "Social e contacto"
 msgid "Social menu"
 msgstr "Menu social"
 
-#: includes/settings/content/admin.php:589
+#: includes/settings/content/admin.php:596
 msgid "Sortable columns"
 msgstr "Colunas ordenáveis"
 
@@ -3729,7 +3733,7 @@ msgstr ""
 "Shortcodes autónomos para campos, helpers de markup e embeds multimédia. Os "
 "shortcodes que pertencem a um módulo permanecem nesse módulo."
 
-#: includes/settings/content/fields.php:379
+#: includes/settings/content/fields.php:381
 msgid "Start playback automatically. Default: false."
 msgstr "Iniciar a reprodução automaticamente. Predefinição: false."
 
@@ -3753,11 +3757,11 @@ msgstr ""
 msgid "Static, no fade: .is-static — panel appears in place."
 msgstr "Estático, sem fade: .is-static — o painel aparece no lugar."
 
-#: includes/settings/content/admin.php:826
+#: includes/settings/content/admin.php:833
 msgid "Status"
 msgstr "Estado"
 
-#: includes/settings/content/admin.php:835
+#: includes/settings/content/admin.php:842
 msgid "Status assigned to the new copy."
 msgstr "Estado atribuído à nova cópia."
 
@@ -3773,16 +3777,16 @@ msgstr ""
 msgid "Subscribe notice"
 msgstr "Aviso de subscrição"
 
-#: includes/settings/content/fields.php:197
-#: includes/settings/content/fields.php:457
+#: includes/settings/content/fields.php:198
+#: includes/settings/content/fields.php:459
 #: includes/modules/fields/subtitle.php:69
 #: includes/modules/fields/subtitle.php:154
 #: includes/modules/fields/subtitle.php:177
-#: includes/modules/fields/hero.php:419
+#: includes/modules/fields/hero.php:435
 msgid "Subtitle"
 msgstr "Subtítulo"
 
-#: includes/settings/content/fields.php:240
+#: includes/settings/content/fields.php:241
 msgid "Subtitle tag: p (default), div, span, or h2–h6."
 msgstr "Etiqueta do subtítulo: p (predefinição), div, span ou h2–h6."
 
@@ -3850,9 +3854,9 @@ msgid "Target"
 msgstr "Destino"
 
 #: includes/settings/content/content.php:100
-#: includes/settings/content/admin.php:219
-#: includes/settings/content/admin.php:619
-#: includes/settings/content/admin.php:847
+#: includes/settings/content/admin.php:226
+#: includes/settings/content/admin.php:626
+#: includes/settings/content/admin.php:854
 #: includes/settings/content/fields.php:85
 #: includes/settings/content/social.php:462
 msgid "Taxonomies"
@@ -3911,11 +3915,11 @@ msgstr "Chave meta do termo."
 msgid "Term taxonomy. Required when $type is term."
 msgstr "Taxonomia do termo. Obrigatório quando $type é term."
 
-#: includes/settings/content/admin.php:681
+#: includes/settings/content/admin.php:688
 msgid "Terms list"
 msgstr "Lista de termos"
 
-#: includes/settings/content/admin.php:692
+#: includes/settings/content/admin.php:699
 msgid "Terms list options"
 msgstr "Opções da lista de termos"
 
@@ -4066,6 +4070,11 @@ msgstr "Estas opções estão no ecrã Extras. Cada interruptor é independente.
 msgid "Thumbnail size name, or none to hide images."
 msgstr "Nome do tamanho da miniatura, ou none para ocultar imagens."
 
+#: includes/settings/content/fields.php:197
+#: includes/modules/fields/hero.php:423
+msgid "Title"
+msgstr "Título"
+
 #: includes/settings/content/content.php:469
 msgid "Title tag"
 msgstr "Etiqueta do título"
@@ -4131,11 +4140,11 @@ msgstr "Atualizar meta da publicação"
 msgid "Update term meta"
 msgstr "Atualizar meta do termo"
 
-#: includes/settings/option.php:172
+#: includes/settings/option.php:173
 msgid "Updates"
 msgstr "Atualizações"
 
-#: includes/modules/fields/hero.php:365
+#: includes/modules/fields/hero.php:372
 msgid "URL"
 msgstr "URL"
 
@@ -4146,11 +4155,11 @@ msgstr "Comportamento da URL"
 #: includes/settings/content/content.php:276
 #: includes/settings/content/content.php:608
 #: includes/settings/content/content.php:1026
-#: includes/settings/content/admin.php:658
+#: includes/settings/content/admin.php:665
 #: includes/settings/content/fields.php:159
-#: includes/settings/content/fields.php:226
-#: includes/settings/content/fields.php:281
-#: includes/settings/content/fields.php:361
+#: includes/settings/content/fields.php:227
+#: includes/settings/content/fields.php:283
+#: includes/settings/content/fields.php:363
 #: includes/settings/content/privacy.php:243
 #: includes/settings/content/social.php:13
 #: includes/settings/content/social.php:133
@@ -4223,11 +4232,11 @@ msgstr ""
 "Usa o ícone do site como logo de início de sessão e aponta automaticamente a "
 "ligação e o título do logo para a página inicial e o nome do site."
 
-#: includes/settings/content/admin.php:894
+#: includes/settings/content/admin.php:901
 msgid "Utilities"
 msgstr "Utilitários"
 
-#: includes/settings/content/admin.php:905
+#: includes/settings/content/admin.php:912
 msgid "Utilities options"
 msgstr "Opções de utilitários"
 
@@ -4265,7 +4274,7 @@ msgstr "Visitar o site do plugin"
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-#: includes/settings/content/fields.php:409
+#: includes/settings/content/fields.php:411
 msgid ""
 "When a featured video is set, Hero uses it as the background. If a "
 "featured/term image is also set, it is used as the video poster."
@@ -4328,7 +4337,7 @@ msgstr ""
 "Atribua um menu em Aparência → Menus e depois imprima-o a partir do tema. O "
 "shortcode não tem atributos e usa sempre as definições do painel:"
 
-#: includes/settings/content/admin.php:659
+#: includes/settings/content/admin.php:666
 msgid ""
 "When enabled, the terms list gains a drag handle and the term edit screen "
 "gets a numeric Order field. Order is stored in term meta:"
@@ -4336,7 +4345,7 @@ msgstr ""
 "Quando ativado, a lista de termos ganha uma pega de arrastar e o ecrã de "
 "edição do termo um campo numérico Ordem. A ordem é guardada na meta do termo:"
 
-#: includes/settings/content/fields.php:270
+#: includes/settings/content/fields.php:272
 msgid ""
 "When Hero is enabled for the same post type or taxonomy as Subtitle, the "
 "standalone Subtitle field is hidden."
@@ -4358,7 +4367,7 @@ msgstr ""
 "menu_order estão incluídos por predefinição. Acrescente a opção "
 "correspondente no select, por exemplo modified|DESC."
 
-#: includes/settings/content/admin.php:739
+#: includes/settings/content/admin.php:746
 msgid "Who can upload"
 msgstr "Quem pode carregar"
 
@@ -4383,7 +4392,7 @@ msgstr ""
 "imprime a folha de estilos quando vê o identificador do script, por isso o "
 "tema só declara a dependência do script."
 
-#: includes/settings/option.php:169
+#: includes/settings/option.php:170
 msgid "WordPress logo"
 msgstr "Logótipo do WordPress"
 
@@ -4412,7 +4421,7 @@ msgstr ""
 "Contentor dos filtros de termo. Defina-lhe data-tcres-query-listing-relation."
 " Predefinição: AND."
 
-#: includes/settings/content/fields.php:232
+#: includes/settings/content/fields.php:233
 msgid "Wrapper tag: header (default), section or div."
 msgstr "Etiqueta contentora: header (predefinição), section ou div."
 

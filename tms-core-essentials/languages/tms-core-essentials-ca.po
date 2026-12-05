@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: TMS Core Essentials\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-11 16:28+0000\n"
-"PO-Revision-Date: 2026-11-25 13:03+0000\n"
+"PO-Revision-Date: 2026-12-05 17:21+0000\n"
 "Last-Translator: \n"
 "Language-Team: Catalan\n"
 "Language: ca\n"
@@ -157,7 +157,7 @@ msgstr "Nom de l’action hook del vostre tema o plugin."
 msgid "Active"
 msgstr "Actiu"
 
-#: includes/modules/fields/hero.php:309
+#: includes/modules/fields/hero.php:313
 msgid "Add button"
 msgstr "Afegeix un botó"
 
@@ -173,7 +173,7 @@ msgstr ""
 "Afegiu una classe d’animació al mateix element que .tcres-modal i obriu-lo "
 "des de qualsevol disparador amb data-tcres-modal-open."
 
-#: includes/settings/content/admin.php:600
+#: includes/settings/content/admin.php:607
 msgid ""
 "Adds a drag handle on the admin list to reorder items by menu_order for the "
 "selected post types."
@@ -181,7 +181,7 @@ msgstr ""
 "Afegeix una ansa d’arrossegament a la llista d’administració per reordenar "
 "elements amb menu_order als tipus de contingut seleccionats."
 
-#: includes/settings/content/admin.php:698
+#: includes/settings/content/admin.php:705
 msgid ""
 "Adds a drag handle on the terms list and an Order field on the term edit "
 "screen for the selected taxonomies."
@@ -189,13 +189,13 @@ msgstr ""
 "Afegeix una ansa d’arrossegament a la llista de termes i un camp Ordre a la "
 "pantalla d’edició del terme per a les taxonomies seleccionades."
 
-#: includes/settings/content/admin.php:911
+#: includes/settings/content/admin.php:918
 msgid "Adds a Duplicate action on the admin list for the selected post types."
 msgstr ""
 "Afegeix una acció Duplica a la llista d’administració per als tipus de "
 "contingut seleccionats."
 
-#: includes/settings/content/fields.php:347
+#: includes/settings/content/fields.php:349
 msgid ""
 "Adds a featured image field on term screens. Useful for taxonomy archives "
 "and modules such as Hero."
@@ -203,7 +203,7 @@ msgstr ""
 "Afegeix un camp d’imatge destacada a les pantalles de termes. Útil per a "
 "arxius de taxonomia i mòduls com Hero."
 
-#: includes/settings/content/fields.php:432
+#: includes/settings/content/fields.php:434
 msgid ""
 "Adds a featured video field on post and term screens. When set, Hero uses "
 "this video as the background (featured/term image becomes the poster when "
@@ -213,7 +213,7 @@ msgstr ""
 "està definit, Hero l’utilitza com a fons (la imatge destacada/del terme "
 "esdevé el pòster si està disponible)."
 
-#: includes/settings/content/fields.php:323
+#: includes/settings/content/fields.php:325
 msgid ""
 "Adds a field to enter extra CSS classes. Classes are applied to the frontend "
 "body tag on singular posts and taxonomy archives."
@@ -246,7 +246,7 @@ msgstr ""
 "d’aquest panell. Imprimiu-lo amb tcres_sitemap_get() o l’shortcode [tcres-"
 "sitemap]."
 
-#: includes/settings/content/fields.php:484
+#: includes/settings/content/fields.php:486
 msgid ""
 "Adds a Hero with title, featured image or featured video (posts), pretitle, "
 "subtitle, description (WYSIWYG) and repeatable link buttons for posts and "
@@ -272,7 +272,7 @@ msgstr ""
 "Afegeix una casella obligatòria de política de privacitat als formularis "
 "seleccionats."
 
-#: includes/settings/content/fields.php:458
+#: includes/settings/content/fields.php:460
 msgid ""
 "Adds a subtitle WYSIWYG in the main editor area for posts, and on term "
 "screens (no media button; primary toolbar only)."
@@ -281,7 +281,7 @@ msgstr ""
 "a les pantalles de termes (sense botó de mitjans; només la barra d’eines "
 "principal)."
 
-#: includes/settings/content/admin.php:580
+#: includes/settings/content/admin.php:587
 msgid ""
 "Adds an image column to the selected post type list tables in the admin."
 msgstr ""
@@ -403,14 +403,14 @@ msgid "All public custom fields (exclude keys starting with _)"
 msgstr ""
 "Tots els camps personalitzats públics (exclou claus que comencin per _)"
 
-#: includes/settings/content/admin.php:921
+#: includes/settings/content/admin.php:928
 msgid ""
 "Allow SVG files in the Media Library. Uploaded SVGs are always sanitized."
 msgstr ""
 "Permetre fitxers SVG a la biblioteca de mitjans. Els SVG pujats sempre es "
 "netegen."
 
-#: includes/settings/content/admin.php:920
+#: includes/settings/content/admin.php:927
 msgid "Allow SVG uploads"
 msgstr "Permetre pujades SVG"
 
@@ -582,7 +582,7 @@ msgstr ""
 "Secció de blog sota una pàgina àncora (0 = pàgina d’entrades de "
 "l’arranjament de lectura)."
 
-#: includes/settings/content/fields.php:322
+#: includes/settings/content/fields.php:324
 #: includes/modules/fields/bodyclass.php:69
 #: includes/modules/fields/bodyclass.php:128
 #: includes/modules/fields/bodyclass.php:151
@@ -609,7 +609,7 @@ msgstr ""
 "Els botons enrere i endavant del navegador sincronitzen les pestanyes via "
 "popstate i hashchange."
 
-#: includes/modules/fields/hero.php:350
+#: includes/modules/fields/hero.php:354
 msgid "Button"
 msgstr "Botó"
 
@@ -631,8 +631,8 @@ msgstr ""
 "loading va en aquest botó mentre carrega la pàgina següent. La graella "
 "mostra també el seu estat de càrrega."
 
-#: includes/settings/content/fields.php:199
-#: includes/modules/fields/hero.php:288
+#: includes/settings/content/fields.php:200
+#: includes/modules/fields/hero.php:292
 msgid "Buttons"
 msgstr "Botons"
 
@@ -719,7 +719,7 @@ msgstr ""
 "Classes: tcres-svg-icon svg-icon svg-icon-inline (si és inline) svg-icon-"
 "{icon-id}."
 
-#: includes/settings/content/admin.php:396
+#: includes/settings/content/admin.php:403
 msgid "Clean admin bar"
 msgstr "Netejar barra d'administració"
 
@@ -747,7 +747,7 @@ msgstr "Tanca el .tcres-modal més proper (fons, botó ×, Cancel·la, etc.)."
 msgid "Collapse"
 msgstr "Replega"
 
-#: includes/settings/content/admin.php:457
+#: includes/settings/content/admin.php:464
 msgid "Columns by post type"
 msgstr "Columnes per tipus de contingut"
 
@@ -759,11 +759,11 @@ msgstr ""
 "Combineu-lo amb .is-full-screen per a un panell a pantalla completa amb les "
 "mateixes classes d’animació."
 
-#: includes/modules/privacy/privacy-consent.php:213
+#: includes/modules/privacy/privacy-consent.php:252
 msgid "Comment Submission Failure"
 msgstr "Error en enviar el comentari"
 
-#: includes/settings/option.php:170 includes/settings/content/privacy.php:560
+#: includes/settings/option.php:171 includes/settings/content/privacy.php:560
 msgid "Comments"
 msgstr "Comentaris"
 
@@ -829,7 +829,7 @@ msgstr "Copiat"
 msgid "Copy link"
 msgstr "Copia l’enllaç"
 
-#: includes/settings/content/admin.php:836
+#: includes/settings/content/admin.php:843
 msgid "Copy options"
 msgstr "Opcions de còpia"
 
@@ -869,7 +869,7 @@ msgid "Custom"
 msgstr "Personalitzat"
 
 #: includes/modules/fields/bodyclass.php:90
-#: includes/modules/fields/hero.php:374
+#: includes/modules/fields/hero.php:389
 msgid "Custom classes"
 msgstr "Classes personalitzades"
 
@@ -893,7 +893,7 @@ msgstr "Camps personalitzats"
 msgid "Custom login page"
 msgstr "Pàgina d'accés personalitzada"
 
-#: includes/settings/content/admin.php:322
+#: includes/settings/content/admin.php:329
 msgid "Custom node IDs"
 msgstr "IDs de nodes personalitzats"
 
@@ -909,7 +909,7 @@ msgstr ""
 msgid "Custom URL"
 msgstr "URL personalitzada"
 
-#: includes/settings/option.php:173
+#: includes/settings/option.php:174
 msgid "Customize"
 msgstr "Personalitza"
 
@@ -947,8 +947,8 @@ msgstr ""
 msgid "Default template"
 msgstr "Plantilla per defecte"
 
-#: includes/settings/content/fields.php:198
-#: includes/modules/fields/hero.php:431
+#: includes/settings/content/fields.php:199
+#: includes/modules/fields/hero.php:447
 msgid "Description"
 msgstr "Descripció"
 
@@ -970,19 +970,19 @@ msgstr "Desactivar l'editor de blocs per a %s"
 msgid "Disable block editor for widgets"
 msgstr "Desactivar l'editor de blocs per als widgets"
 
-#: includes/settings/content/admin.php:389
+#: includes/settings/content/admin.php:396
 msgid "Disable comments"
 msgstr "Desactivar comentaris"
 
-#: includes/settings/content/admin.php:353
+#: includes/settings/content/admin.php:360
 msgid "Disable features"
 msgstr "Desactivar funcionalitats"
 
-#: includes/settings/content/admin.php:364
+#: includes/settings/content/admin.php:371
 msgid "Disable features options"
 msgstr "Opcions de desactivació"
 
-#: includes/settings/content/fields.php:205
+#: includes/settings/content/fields.php:206
 msgid ""
 "Disable fields in the Hero editor. Existing values still print on the "
 "frontend."
@@ -1015,19 +1015,19 @@ msgstr ""
 msgid "Disable frontend JS"
 msgstr "Desactivar JS del frontend"
 
-#: includes/settings/content/admin.php:126
+#: includes/settings/content/admin.php:127
 msgid "Disable Gutenberg"
 msgstr "Desactivar Gutenberg"
 
-#: includes/settings/content/admin.php:138
+#: includes/settings/content/admin.php:143
 msgid "Disable Gutenberg options"
 msgstr "Opcions per desactivar Gutenberg"
 
-#: includes/settings/content/admin.php:369
+#: includes/settings/content/admin.php:376
 msgid "Disable post types"
 msgstr "Desactivar tipus de contingut"
 
-#: includes/settings/content/admin.php:379
+#: includes/settings/content/admin.php:386
 msgid "Disable taxonomies"
 msgstr "Desactivar taxonomies"
 
@@ -1047,7 +1047,7 @@ msgstr ""
 "Desactiva els scripts i estils d'emojis al frontend, a l'escriptori, a "
 "l'editor de blocs, al RSS, al correu i a l'editor clàssic."
 
-#: includes/settings/content/admin.php:370
+#: includes/settings/content/admin.php:377
 msgid ""
 "Disables selected post type admin screens and redirects their frontend URLs "
 "to the homepage."
@@ -1055,7 +1055,7 @@ msgstr ""
 "Desactiva les pantalles d'administració dels tipus de contingut seleccionats "
 "i redirigeix les seves URLs del frontend a la pàgina d'inici."
 
-#: includes/settings/content/admin.php:380
+#: includes/settings/content/admin.php:387
 msgid ""
 "Disables selected taxonomy admin screens and redirects their frontend "
 "archives to the homepage."
@@ -1087,12 +1087,12 @@ msgstr "No cercar en camps personalitzats"
 msgid "Do you need help?"
 msgstr "Necessites ajuda?"
 
-#: includes/settings/content/admin.php:784
+#: includes/settings/content/admin.php:791
 msgid "Draft"
 msgstr "Esborrany"
 
-#: includes/settings/content/admin.php:599
-#: includes/settings/content/admin.php:697
+#: includes/settings/content/admin.php:606
+#: includes/settings/content/admin.php:704
 #: includes/modules/admin/terms-list.php:88
 #: includes/modules/admin/posts-list.php:93
 msgid "Drag to reorder"
@@ -1102,7 +1102,7 @@ msgstr "Arrossega per reordenar"
 msgid "Duplicate"
 msgstr "Duplicar"
 
-#: includes/settings/content/admin.php:910
+#: includes/settings/content/admin.php:917
 msgid "Duplicate posts"
 msgstr "Duplicar entrades"
 
@@ -1112,7 +1112,7 @@ msgstr "Duplicar entrades"
 msgid "Duplicate “%s”"
 msgstr "Duplicar “%s”"
 
-#: includes/settings/content/admin.php:824
+#: includes/settings/content/admin.php:831
 msgid "Duplicated post"
 msgstr "Entrada duplicada"
 
@@ -1302,7 +1302,7 @@ msgstr "Scripts externs"
 msgid "Extra CSS class(es). The nav always includes tcres-breadcrumbs."
 msgstr "Classe(s) CSS addicionals. El nav sempre inclou tcres-breadcrumbs."
 
-#: includes/settings/content/fields.php:244
+#: includes/settings/content/fields.php:245
 msgid "Extra CSS class(es). The wrapper always includes tcres-hero."
 msgstr "Classe(s) CSS addicionals. El contenidor sempre inclou tcres-hero."
 
@@ -1327,26 +1327,26 @@ msgstr "ID de pàgina de Facebook"
 msgid "Fallback taxonomy (default: post_tag)."
 msgstr "Taxonomia de reserva (per defecte: post_tag)."
 
-#: includes/settings/content/admin.php:869
+#: includes/settings/content/admin.php:876
 #: includes/modules/fields/term-image.php:150
 #: includes/modules/fields/term-image.php:170
 msgid "Featured image"
 msgstr "Imatge destacada"
 
-#: includes/settings/content/admin.php:579
+#: includes/settings/content/admin.php:586
 msgid "Featured image column"
 msgstr "Columna d'imatge destacada"
 
-#: includes/settings/content/fields.php:346
+#: includes/settings/content/fields.php:348
 msgid "Featured image for terms"
 msgstr "Imatge destacada per a termes"
 
-#: includes/settings/content/fields.php:248
+#: includes/settings/content/fields.php:249
 msgid "Featured image size name (default: full), or [width, height]."
 msgstr ""
 "Nom de la mida d'imatge destacada (per defecte: full), o [width, height]."
 
-#: includes/settings/content/fields.php:431
+#: includes/settings/content/fields.php:433
 #: includes/modules/fields/featured-video.php:252
 #: includes/modules/fields/featured-video.php:305
 #: includes/modules/fields/featured-video.php:325
@@ -1358,7 +1358,7 @@ msgid "Field modules"
 msgstr "Mòduls de camps"
 
 #: includes/settings/navigation.php:32 includes/settings/content/fields.php:131
-#: includes/settings/content/fields.php:203
+#: includes/settings/content/fields.php:204
 msgid "Fields"
 msgstr "Camps"
 
@@ -1428,7 +1428,7 @@ msgstr "Peu de pàgina"
 msgid "Footer selector"
 msgstr "Selector del peu"
 
-#: includes/modules/security/security.php:60
+#: includes/modules/security/security.php:102
 msgid "Forbidden"
 msgstr "Prohibit"
 
@@ -1618,9 +1618,9 @@ msgstr "Hola, necessito més informació sobre els vostres productes/serveis."
 msgid "Helpers"
 msgstr "Ajudants"
 
-#: includes/settings/content/fields.php:483
-#: includes/modules/fields/hero.php:481 includes/modules/fields/hero.php:516
-#: includes/modules/fields/hero.php:552
+#: includes/settings/content/fields.php:485
+#: includes/modules/fields/hero.php:538 includes/modules/fields/hero.php:616
+#: includes/modules/fields/hero.php:657
 msgid "Hero"
 msgstr "Hero"
 
@@ -1632,7 +1632,7 @@ msgstr "Amagar termes de taxonomia buits"
 msgid "Hide login error messages"
 msgstr "Amagar missatges d'error d'accés"
 
-#: includes/settings/content/admin.php:397
+#: includes/settings/content/admin.php:404
 msgid ""
 "Hides selected admin bar nodes per user role, including custom node IDs."
 msgstr ""
@@ -1704,7 +1704,7 @@ msgstr "Accepto la %s."
 msgid "I accept the [privacy_policy]."
 msgstr "Accepto la [privacy_policy]."
 
-#: includes/modules/privacy/privacy-consent.php:354
+#: includes/modules/privacy/privacy-consent.php:403
 msgid "I accept the privacy policy."
 msgstr "Accepto la política de privacitat."
 
@@ -1737,7 +1737,7 @@ msgstr "ID de l'adjunt d'imatge."
 msgid "Image size"
 msgstr "Mida d'imatge"
 
-#: includes/settings/content/fields.php:287
+#: includes/settings/content/fields.php:289
 msgid "Image size name (default: full), or [width, height]."
 msgstr "Nom de la mida d'imatge (per defecte: full), o [width, height]."
 
@@ -1910,7 +1910,7 @@ msgstr "Atribut title de l'enllaç"
 msgid "Link styled as a button. Optional: class, title, blank=\"yes\"."
 msgstr "Enllaç amb estil de botó. Opcional: class, title, blank=\"yes\"."
 
-#: includes/modules/fields/hero.php:357
+#: includes/modules/fields/hero.php:364
 msgid "Link text"
 msgstr "Text de l'enllaç"
 
@@ -1957,7 +1957,7 @@ msgstr ""
 msgid "Login"
 msgstr "Accés"
 
-#: includes/modules/security/security.php:28
+#: includes/modules/security/security.php:22
 msgid "Login failed. Check your credentials and try again."
 msgstr "Error d'accés. Comprova les teves credencials i torna-ho a provar."
 
@@ -1969,7 +1969,7 @@ msgstr "Pàgina d'accés"
 msgid "Logout redirect"
 msgstr "Redirecció en tancar la sessió"
 
-#: includes/settings/content/fields.php:387
+#: includes/settings/content/fields.php:389
 msgid "Loop playback. Default: false."
 msgstr "Reproducció en bucle. Per defecte: false."
 
@@ -1986,7 +1986,7 @@ msgstr "Més baix = més suau / més pesat (per defecte 0.05)."
 msgid "Mail"
 msgstr "Correu"
 
-#: includes/settings/content/admin.php:590
+#: includes/settings/content/admin.php:597
 msgid ""
 "Makes selected list columns sortable for each post type (author and taxonomy "
 "columns)."
@@ -2026,7 +2026,7 @@ msgstr "Ordre del menú"
 msgid "Messenger"
 msgstr "Messenger"
 
-#: includes/settings/content/admin.php:858
+#: includes/settings/content/admin.php:865
 msgid "Meta"
 msgstr "Meta"
 
@@ -2036,8 +2036,8 @@ msgstr "Clau meta que emmagatzema un grup de camps."
 
 #: includes/settings/content/content.php:338
 #: includes/settings/content/fields.php:181
-#: includes/settings/content/fields.php:299
-#: includes/settings/content/fields.php:405
+#: includes/settings/content/fields.php:301
+#: includes/settings/content/fields.php:407
 msgid "Meta key:"
 msgstr "Clau meta:"
 
@@ -2050,7 +2050,7 @@ msgstr "Claus meta"
 msgid "Meta keys to read from $_POST. Nonce is derived from the first element."
 msgstr "Claus meta a llegir de $_POST. El nonce es deriva del primer element."
 
-#: includes/settings/content/fields.php:260
+#: includes/settings/content/fields.php:261
 msgid "Meta keys:"
 msgstr "Claus meta:"
 
@@ -2095,7 +2095,7 @@ msgstr "Moviment"
 msgid "Move up when the footer is visible"
 msgstr "Pujar quan el peu sigui visible"
 
-#: includes/settings/content/fields.php:383
+#: includes/settings/content/fields.php:385
 msgid ""
 "Mute audio. Default: true when autoplay is on (required by browsers), "
 "otherwise false."
@@ -2123,7 +2123,7 @@ msgstr ""
 "desactivat a Extras, el llistat es queda a la primera pàgina que pinta PHP. "
 "Aquesta versió no copia els filtres a l’URL."
 
-#: includes/settings/option.php:171
+#: includes/settings/option.php:172
 msgid "New content"
 msgstr "Nou contingut"
 
@@ -2131,24 +2131,24 @@ msgstr "Nou contingut"
 msgid "No custom post types with a UI were found."
 msgstr "No s'han trobat tipus de contingut personalitzats amb interfície."
 
-#: includes/settings/content/admin.php:288
+#: includes/settings/content/admin.php:295
 msgid "No editable roles were found."
 msgstr "No s'han trobat rols editables."
 
 #: includes/settings/content/content.php:409
-#: includes/settings/content/admin.php:164
-#: includes/settings/content/admin.php:179
-#: includes/settings/content/admin.php:418
-#: includes/settings/content/admin.php:459
-#: includes/settings/content/admin.php:518
-#: includes/settings/content/admin.php:794
+#: includes/settings/content/admin.php:140
+#: includes/settings/content/admin.php:186
+#: includes/settings/content/admin.php:425
+#: includes/settings/content/admin.php:466
+#: includes/settings/content/admin.php:525
+#: includes/settings/content/admin.php:801
 #: includes/settings/content/fields.php:74
 msgid "No eligible post types were found."
 msgstr "No s'han trobat tipus de contingut aptes."
 
 #: includes/settings/content/content.php:503
-#: includes/settings/content/admin.php:221
-#: includes/settings/content/admin.php:621
+#: includes/settings/content/admin.php:228
+#: includes/settings/content/admin.php:628
 #: includes/settings/content/fields.php:100
 msgid "No eligible taxonomies were found."
 msgstr "No s'han trobat taxonomies aptes."
@@ -2170,7 +2170,7 @@ msgstr "Sense paràmetres."
 msgid "No public custom post types are registered."
 msgstr "No hi ha tipus de contingut personalitzats públics registrats."
 
-#: includes/settings/content/admin.php:741
+#: includes/settings/content/admin.php:748
 msgid "No roles with upload permission were found."
 msgstr "No s'han trobat rols amb permís de pujada."
 
@@ -2178,7 +2178,7 @@ msgstr "No s'han trobat rols amb permís de pujada."
 msgid "No searchable post types were found."
 msgstr "No s'han trobat tipus de contingut cercables."
 
-#: includes/settings/content/admin.php:477
+#: includes/settings/content/admin.php:484
 msgid "No sortable columns available for this post type."
 msgstr ""
 "No hi ha columnes ordenables disponibles per a aquest tipus de contingut."
@@ -2240,7 +2240,7 @@ msgid "On a button: modal id (#my-modal) or selector to open on click."
 msgstr ""
 "En un botó: id del modal (#my-modal) o selector que s’obre en fer clic."
 
-#: includes/settings/content/fields.php:267
+#: includes/settings/content/fields.php:269
 msgid ""
 "On taxonomy archives, the image comes from Featured image for terms when "
 "that module is enabled for the taxonomy."
@@ -2248,11 +2248,11 @@ msgstr ""
 "Als arxius de taxonomia, la imatge prové d’Imatge destacada per a termes "
 "quan aquest mòdul està habilitat per a la taxonomia."
 
-#: includes/settings/content/admin.php:661
+#: includes/settings/content/admin.php:668
 msgid "On the frontend, query terms with that meta key:"
 msgstr "Al frontend, consulta els termes amb aquesta clau meta:"
 
-#: includes/settings/content/admin.php:330
+#: includes/settings/content/admin.php:337
 msgid "One admin bar node ID per line, or separated by commas."
 msgstr ""
 "Un ID de node de la barra d'administració per línia o separat per comes."
@@ -2269,7 +2269,7 @@ msgstr ""
 msgid "One key per line, or separated by commas."
 msgstr "Una clau per línia, o separades per comes."
 
-#: includes/settings/content/admin.php:767
+#: includes/settings/content/admin.php:774
 msgid ""
 "Only roles that can already upload media are listed. SVG sanitization is "
 "always enabled and cannot be turned off."
@@ -2285,9 +2285,9 @@ msgstr "Només claus meta específiques"
 msgid "Open chat options"
 msgstr "Obre les opcions del xat"
 
-#: includes/modules/fields/hero.php:390
-msgid "Open in new tab"
-msgstr "Obre en una pestanya nova"
+#: includes/modules/fields/hero.php:386
+msgid "Open link in a new tab"
+msgstr "Obre l'enllaç en una pestanya nova"
 
 #: includes/settings/content/extras.php:86
 msgid ""
@@ -2297,11 +2297,11 @@ msgstr ""
 "Biblioteques de tercers opcionals incloses. Activeu només el que el vostre "
 "tema necessiti; el connector no les inicialitza."
 
-#: includes/settings/content/fields.php:291
+#: includes/settings/content/fields.php:293
 msgid "Optional CSS class for the img element."
 msgstr "Classe CSS opcional per a l’element img."
 
-#: includes/settings/content/fields.php:367
+#: includes/settings/content/fields.php:369
 msgid "Optional CSS class for the video element."
 msgstr "Classe CSS opcional per a l’element video."
 
@@ -2332,20 +2332,20 @@ msgid "Optional post ID (defaults to the current post)."
 msgstr "ID d’entrada opcional (per defecte l’entrada actual)."
 
 #: includes/settings/content/content.php:334
-#: includes/settings/content/fields.php:252
-#: includes/settings/content/fields.php:397
+#: includes/settings/content/fields.php:253
+#: includes/settings/content/fields.php:399
 msgid "Optional post ID (defaults to the current singular post)."
 msgstr "ID d’entrada opcional (per defecte l’entrada singular actual)."
 
 #: includes/settings/content/fields.php:177
-#: includes/settings/content/fields.php:256
-#: includes/settings/content/fields.php:295
-#: includes/settings/content/fields.php:401
+#: includes/settings/content/fields.php:257
+#: includes/settings/content/fields.php:297
+#: includes/settings/content/fields.php:403
 msgid "Optional term ID (defaults to the current taxonomy archive term)."
 msgstr ""
 "ID de terme opcional (per defecte el terme de l’arxiu de taxonomia actual)."
 
-#: includes/settings/content/fields.php:371
+#: includes/settings/content/fields.php:373
 msgid "Optional video attributes:"
 msgstr "Atributs de vídeo opcionals:"
 
@@ -2515,7 +2515,7 @@ msgstr ""
 "Analitza una cadena de data i la formata amb la configuració regional de "
 "WordPress (wp_date)."
 
-#: includes/settings/content/admin.php:785
+#: includes/settings/content/admin.php:792
 msgid "Pending review"
 msgstr "Pendent de revisió"
 
@@ -2561,7 +2561,7 @@ msgstr "Format de sortida PHP. Si és buit, usa Configuració → General."
 msgid "Pixels between the button and the footer when lifting."
 msgstr "Píxels entre el botó i el peu en elevar-lo."
 
-#: includes/settings/content/fields.php:391
+#: includes/settings/content/fields.php:393
 msgid "Play inline on mobile. Default: true."
 msgstr "Reproduir en línia al mòbil. Per defecte: true."
 
@@ -2615,19 +2615,19 @@ msgstr "Slugs de tipus de contingut exclosos per defecte."
 #: includes/settings/content/content.php:398
 #: includes/settings/content/content.php:846
 #: includes/settings/content/content.php:1170
-#: includes/settings/content/admin.php:177
-#: includes/settings/content/admin.php:416
-#: includes/settings/content/admin.php:516
-#: includes/settings/content/admin.php:792
+#: includes/settings/content/admin.php:184
+#: includes/settings/content/admin.php:423
+#: includes/settings/content/admin.php:523
+#: includes/settings/content/admin.php:799
 #: includes/settings/content/fields.php:59
 msgid "Post types"
 msgstr "Tipus de contingut"
 
-#: includes/settings/content/admin.php:563
+#: includes/settings/content/admin.php:570
 msgid "Posts list"
 msgstr "Llista d’entrades"
 
-#: includes/settings/content/admin.php:574
+#: includes/settings/content/admin.php:581
 msgid "Posts list options"
 msgstr "Opcions de la llista d’entrades"
 
@@ -2667,11 +2667,11 @@ msgstr ""
 "(strong, em, enllaços, etc.)."
 
 #: includes/settings/content/fields.php:196
-#: includes/modules/fields/hero.php:407
+#: includes/modules/fields/hero.php:411
 msgid "Pretitle"
 msgstr "Pretítol"
 
-#: includes/settings/content/fields.php:236
+#: includes/settings/content/fields.php:237
 msgid "Pretitle tag: p (default), div or span."
 msgstr "Etiqueta del pretítol: p (per defecte), div o span."
 
@@ -2769,7 +2769,7 @@ msgstr ""
 "per afinitat de taxonomia i després entrades aleatòries. L’shortcode no té "
 "atributs i sempre usa els ajustos del panell:"
 
-#: includes/settings/content/fields.php:282
+#: includes/settings/content/fields.php:284
 msgid ""
 "Print the featured image for the current taxonomy archive term (or a "
 "specific term ID):"
@@ -2777,22 +2777,25 @@ msgstr ""
 "Imprimeix la imatge destacada del terme de l’arxiu de taxonomia actual (o "
 "d’un ID de terme concret):"
 
-#: includes/settings/content/fields.php:362
+#: includes/settings/content/fields.php:364
 msgid "Print the featured video for the current post/term (or a specific ID):"
 msgstr ""
 "Imprimeix el vídeo destacat de l’entrada/terme actual (o d’un ID concret):"
 
-#: includes/settings/content/fields.php:227
+#: includes/settings/content/fields.php:228
 msgid ""
 "Print the hero on the frontend (auto-detects singular posts and taxonomy "
-"archives). Includes the title. Background uses Featured video when set (with "
-"featured/term image as poster when available), otherwise the featured image "
-"(posts) or term featured image:"
+"archives). The title uses the Hero Title field when it has content, "
+"otherwise the post or term title. Background uses Featured video when set "
+"(with featured/term image as poster when available), otherwise the featured "
+"image (posts) or term featured image:"
 msgstr ""
-"Imprimeix l’hero al frontend (detecta automàticament entrades singulars i "
-"arxius de taxonomia). Inclou el títol. El fons usa el vídeo destacat si està "
-"definit (amb la imatge destacada/del terme com a pòster si està disponible); "
-"si no, la imatge destacada (entrades) o la imatge destacada del terme:"
+"Imprimeix l'hero al frontend (detecta automàticament entrades individuals i "
+"arxius de taxonomia). El títol fa servir el camp Títol de l'Hero quan té "
+"contingut; si no, el títol de l'entrada o del terme. El fons fa servir el "
+"vídeo destacat si està definit (amb la imatge destacada o de terme com a "
+"pòster quan n'hi ha), si no la imatge destacada (entrades) o la imatge "
+"destacada del terme:"
 
 #: includes/settings/navigation.php:34
 msgid "Privacy and forms"
@@ -2810,11 +2813,11 @@ msgstr "Avís de privacitat"
 msgid "privacy policy"
 msgstr "política de privacitat"
 
-#: includes/settings/content/admin.php:786
+#: includes/settings/content/admin.php:793
 msgid "Private"
 msgstr "Privat"
 
-#: includes/modules/security/security.php:59
+#: includes/modules/security/security.php:101
 msgid "Proxy access is not allowed."
 msgstr "L’accés per proxy no està permès."
 
@@ -2835,7 +2838,7 @@ msgstr ""
 "taxonomia i de terme del visitant només poden usar aquesta llista. El scope "
 "no queda limitat per ella."
 
-#: includes/settings/content/admin.php:787
+#: includes/settings/content/admin.php:794
 msgid "Published"
 msgstr "Publicat"
 
@@ -2933,7 +2936,7 @@ msgstr "Tipus de contingut per al contingut relacionat"
 msgid "Related content taxonomies to display"
 msgstr "Taxonomies de contingut relacionat a mostrar"
 
-#: includes/modules/fields/hero.php:352
+#: includes/modules/fields/hero.php:356
 msgid "Remove button"
 msgstr "Elimina el botó"
 
@@ -2978,7 +2981,7 @@ msgstr "Elimina el manifest WLW"
 msgid "Remove WordPress version"
 msgstr "Elimina la versió de WordPress"
 
-#: includes/settings/content/admin.php:390
+#: includes/settings/content/admin.php:397
 msgid ""
 "Removes comments from the admin, admin bar, and frontend for all post types."
 msgstr ""
@@ -3058,7 +3061,9 @@ msgid "Replace video"
 msgstr "Substitueix el vídeo"
 
 #: includes/settings/content/security.php:20
-msgid "Replaces login and password recovery errors that reveal whether the account exists."
+msgid ""
+"Replaces login and password recovery errors that reveal whether the account "
+"exists."
 msgstr ""
 "Substitueix els errors d’accés i de recuperació de contrasenya que revelen "
 "si el compte existeix."
@@ -3417,10 +3422,6 @@ msgstr "Seguretat i rendiment"
 msgid "Security options"
 msgstr "Opcions de seguretat"
 
-#: includes/modules/fields/hero.php:382
-msgid "Select"
-msgstr "Selecciona"
-
 #: includes/modules/content/related-content.php:751
 msgid "Select a post"
 msgstr "Seleccioneu una entrada"
@@ -3437,6 +3438,10 @@ msgstr "Seleccioneu el vídeo destacat"
 #: includes/modules/fields/term-image.php:132
 msgid "Select image"
 msgstr "Seleccioneu una imatge"
+
+#: includes/modules/fields/hero.php:361
+msgid "Select link"
+msgstr "Seleccioneu un enllaç"
 
 #: includes/modules/content/related-content.php:745
 msgid "Select posts to display:"
@@ -3456,14 +3461,14 @@ msgstr ""
 msgid "Select video"
 msgstr "Seleccioneu un vídeo"
 
-#: includes/settings/content/admin.php:206
+#: includes/settings/content/admin.php:213
 msgid ""
 "Selected post type admin screens and frontend URLs redirect to the homepage."
 msgstr ""
 "Les pantalles d'administració i URLs frontend dels tipus de contingut "
 "seleccionats redirigeixen a la pàgina d'inici."
 
-#: includes/settings/content/admin.php:268
+#: includes/settings/content/admin.php:275
 msgid ""
 "Selected taxonomy admin screens and frontend archives redirect to the "
 "homepage."
@@ -3573,7 +3578,7 @@ msgstr "Mostra l’inici"
 msgid "Show list bullets"
 msgstr "Mostra els pics de llista"
 
-#: includes/settings/content/fields.php:375
+#: includes/settings/content/fields.php:377
 msgid ""
 "Show native controls. Default: true when autoplay is off, false when "
 "autoplay is on."
@@ -3718,7 +3723,7 @@ msgstr "Social i contacte"
 msgid "Social menu"
 msgstr "Menú social"
 
-#: includes/settings/content/admin.php:589
+#: includes/settings/content/admin.php:596
 msgid "Sortable columns"
 msgstr "Columnes ordenables"
 
@@ -3734,7 +3739,7 @@ msgstr ""
 "Shortcodes independents per a camps, helpers de marcatge i incrustacions de "
 "mitjans. Els shortcodes que pertanyen a un mòdul romanen en aquell mòdul."
 
-#: includes/settings/content/fields.php:379
+#: includes/settings/content/fields.php:381
 msgid "Start playback automatically. Default: false."
 msgstr "Inicia la reproducció automàticament. Per defecte: false."
 
@@ -3758,11 +3763,11 @@ msgstr ""
 msgid "Static, no fade: .is-static — panel appears in place."
 msgstr "Estàtic, sense fos: .is-static — el panell apareix al seu lloc."
 
-#: includes/settings/content/admin.php:826
+#: includes/settings/content/admin.php:833
 msgid "Status"
 msgstr "Estat"
 
-#: includes/settings/content/admin.php:835
+#: includes/settings/content/admin.php:842
 msgid "Status assigned to the new copy."
 msgstr "Estat assignat a la nova còpia."
 
@@ -3778,16 +3783,16 @@ msgstr ""
 msgid "Subscribe notice"
 msgstr "Avís de subscripció"
 
-#: includes/settings/content/fields.php:197
-#: includes/settings/content/fields.php:457
+#: includes/settings/content/fields.php:198
+#: includes/settings/content/fields.php:459
 #: includes/modules/fields/subtitle.php:69
 #: includes/modules/fields/subtitle.php:154
 #: includes/modules/fields/subtitle.php:177
-#: includes/modules/fields/hero.php:419
+#: includes/modules/fields/hero.php:435
 msgid "Subtitle"
 msgstr "Subtítol"
 
-#: includes/settings/content/fields.php:240
+#: includes/settings/content/fields.php:241
 msgid "Subtitle tag: p (default), div, span, or h2–h6."
 msgstr "Etiqueta del subtítol: p (per defecte), div, span o h2–h6."
 
@@ -3855,9 +3860,9 @@ msgid "Target"
 msgstr "Destí"
 
 #: includes/settings/content/content.php:100
-#: includes/settings/content/admin.php:219
-#: includes/settings/content/admin.php:619
-#: includes/settings/content/admin.php:847
+#: includes/settings/content/admin.php:226
+#: includes/settings/content/admin.php:626
+#: includes/settings/content/admin.php:854
 #: includes/settings/content/fields.php:85
 #: includes/settings/content/social.php:462
 msgid "Taxonomies"
@@ -3916,11 +3921,11 @@ msgstr "Clau de meta del terme."
 msgid "Term taxonomy. Required when $type is term."
 msgstr "Taxonomia del terme. Obligatori quan $type és term."
 
-#: includes/settings/content/admin.php:681
+#: includes/settings/content/admin.php:688
 msgid "Terms list"
 msgstr "Llista de termes"
 
-#: includes/settings/content/admin.php:692
+#: includes/settings/content/admin.php:699
 msgid "Terms list options"
 msgstr "Opcions de la llista de termes"
 
@@ -4074,6 +4079,11 @@ msgstr ""
 msgid "Thumbnail size name, or none to hide images."
 msgstr "Nom de la mida de miniatura, o none per amagar imatges."
 
+#: includes/settings/content/fields.php:197
+#: includes/modules/fields/hero.php:423
+msgid "Title"
+msgstr "Títol"
+
 #: includes/settings/content/content.php:469
 msgid "Title tag"
 msgstr "Etiqueta del títol"
@@ -4139,11 +4149,11 @@ msgstr "Actualitza la meta de l’entrada"
 msgid "Update term meta"
 msgstr "Actualitza la meta del terme"
 
-#: includes/settings/option.php:172
+#: includes/settings/option.php:173
 msgid "Updates"
 msgstr "Actualitzacions"
 
-#: includes/modules/fields/hero.php:365
+#: includes/modules/fields/hero.php:372
 msgid "URL"
 msgstr "URL"
 
@@ -4154,11 +4164,11 @@ msgstr "Comportament de l’URL"
 #: includes/settings/content/content.php:276
 #: includes/settings/content/content.php:608
 #: includes/settings/content/content.php:1026
-#: includes/settings/content/admin.php:658
+#: includes/settings/content/admin.php:665
 #: includes/settings/content/fields.php:159
-#: includes/settings/content/fields.php:226
-#: includes/settings/content/fields.php:281
-#: includes/settings/content/fields.php:361
+#: includes/settings/content/fields.php:227
+#: includes/settings/content/fields.php:283
+#: includes/settings/content/fields.php:363
 #: includes/settings/content/privacy.php:243
 #: includes/settings/content/social.php:13
 #: includes/settings/content/social.php:133
@@ -4232,11 +4242,11 @@ msgstr ""
 "Utilitza la icona del lloc com a logo d'accés i apunta automàticament "
 "l'enllaç i el títol del logo a l'inici i al nom del lloc."
 
-#: includes/settings/content/admin.php:894
+#: includes/settings/content/admin.php:901
 msgid "Utilities"
 msgstr "Utilitats"
 
-#: includes/settings/content/admin.php:905
+#: includes/settings/content/admin.php:912
 msgid "Utilities options"
 msgstr "Opcions d’utilitats"
 
@@ -4275,7 +4285,7 @@ msgstr "Visiteu el lloc del connector"
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-#: includes/settings/content/fields.php:409
+#: includes/settings/content/fields.php:411
 msgid ""
 "When a featured video is set, Hero uses it as the background. If a "
 "featured/term image is also set, it is used as the video poster."
@@ -4338,7 +4348,7 @@ msgstr ""
 "Assigneu un menú a Aparença → Menús i després imprimiu-lo des del tema. "
 "L’shortcode no té atributs i sempre usa els ajustos del panell:"
 
-#: includes/settings/content/admin.php:659
+#: includes/settings/content/admin.php:666
 msgid ""
 "When enabled, the terms list gains a drag handle and the term edit screen "
 "gets a numeric Order field. Order is stored in term meta:"
@@ -4347,7 +4357,7 @@ msgstr ""
 "pantalla d’edició del terme un camp numèric Ordre. L’ordre es desa a la meta "
 "del terme:"
 
-#: includes/settings/content/fields.php:270
+#: includes/settings/content/fields.php:272
 msgid ""
 "When Hero is enabled for the same post type or taxonomy as Subtitle, the "
 "standalone Subtitle field is hidden."
@@ -4369,7 +4379,7 @@ msgstr ""
 "menu_order estan inclosos per defecte. Afegiu l’opció corresponent al select,"
 " per exemple modified|DESC."
 
-#: includes/settings/content/admin.php:739
+#: includes/settings/content/admin.php:746
 msgid "Who can upload"
 msgstr "Qui pot pujar"
 
@@ -4394,7 +4404,7 @@ msgstr ""
 "plugin imprimeix el full d'estils quan veu l'identificador de l'script, de "
 "manera que el tema només declara la dependència de l'script."
 
-#: includes/settings/option.php:169
+#: includes/settings/option.php:170
 msgid "WordPress logo"
 msgstr "Logo de WordPress"
 
@@ -4423,7 +4433,7 @@ msgstr ""
 "Contenidor dels filtres de terme. Poseu-hi data-tcres-query-listing-relation."
 " Predeterminat: AND."
 
-#: includes/settings/content/fields.php:232
+#: includes/settings/content/fields.php:233
 msgid "Wrapper tag: header (default), section or div."
 msgstr "Etiqueta contenidora: header (per defecte), section o div."
 

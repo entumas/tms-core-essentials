@@ -81,6 +81,8 @@ function tcres_hero_tiny_mce_before_init( array $settings, string $editor_id ): 
 	$compact_ids = array(
 		'tcres_hero_pretitle',
 		'tcres_hero_pretitle_term',
+		'tcres_hero_title',
+		'tcres_hero_title_term',
 		'tcres_hero_subtitle',
 		'tcres_hero_subtitle_term',
 	);
@@ -118,6 +120,8 @@ function tcres_hero_teeny_buttons( array $buttons, string $editor_id ): array {
 	$compact_ids = array(
 		'tcres_hero_pretitle',
 		'tcres_hero_pretitle_term',
+		'tcres_hero_title',
+		'tcres_hero_title_term',
 		'tcres_hero_subtitle',
 		'tcres_hero_subtitle_term',
 	);
@@ -353,6 +357,9 @@ function tcres_hero_render_button_row( $index, array $button ): void {
 			</a>
 		</p>
 		<div class="tcres-hero-button-fields">
+			<button type="button" class="button tcres-hero-button-select" data-tcres-hero-select-link>
+				<?php esc_html_e( 'Select link', 'tms-core-essentials' ); ?>
+			</button>
 			<label class="tcres-hero-button-title">
 				<span class="tcres-metabox-field-label"><?php esc_html_e( 'Link text', 'tms-core-essentials' ); ?></span>
 				<input type="text"
@@ -370,6 +377,14 @@ function tcres_hero_render_button_row( $index, array $button ): void {
 					value="<?php echo esc_attr( $url ); ?>"
 					data-tcres-hero-button-url />
 			</label>
+			<label class="tcres-hero-button-target">
+				<input type="checkbox"
+					name="<?php echo esc_attr( $base . '[target]' ); ?>"
+					value="1"
+					data-tcres-hero-button-target
+					<?php checked( $target ); ?> />
+				<span><?php esc_html_e( 'Open link in a new tab', 'tms-core-essentials' ); ?></span>
+			</label>
 			<label class="tcres-hero-button-class">
 				<span class="tcres-metabox-field-label"><?php esc_html_e( 'Custom classes', 'tms-core-essentials' ); ?></span>
 				<input type="text"
@@ -378,24 +393,13 @@ function tcres_hero_render_button_row( $index, array $button ): void {
 					value="<?php echo esc_attr( $class ); ?>"
 					data-tcres-hero-button-class />
 			</label>
-			<button type="button" class="button tcres-hero-button-select" data-tcres-hero-select-link>
-				<?php esc_html_e( 'Select', 'tms-core-essentials' ); ?>
-			</button>
-			<label class="tcres-hero-button-target">
-				<input type="checkbox"
-					name="<?php echo esc_attr( $base . '[target]' ); ?>"
-					value="1"
-					data-tcres-hero-button-target
-					<?php checked( $target ); ?> />
-				<span><?php esc_html_e( 'Open in new tab', 'tms-core-essentials' ); ?></span>
-			</label>
 		</div>
 	</div>
 	<?php
 }
 
 
-function tcres_hero_render_fields( string $pretitle, string $subtitle, string $description, array $buttons, string $context = 'metabox' ): void {
+function tcres_hero_render_fields( string $pretitle, string $title, string $subtitle, string $description, array $buttons, string $context = 'metabox' ): void {
 	$suffix = $context === 'term'
 		? '_term'
 		: '';
@@ -411,6 +415,18 @@ function tcres_hero_render_fields( string $pretitle, string $subtitle, string $d
 				id="tcres_hero_pretitle<?php echo esc_attr( $suffix ); ?>"
 				name="tcres_hero_pretitle"
 				rows="2"><?php echo esc_textarea( $pretitle ); ?></textarea>
+		</div>
+		<?php endif; ?>
+		<?php if ( empty( tcres_option_get( 'hero', 'disable_title' ) ) ) : ?>
+		<div class="tcres-metabox-field tcres-wysiwyg-compact">
+			<label class="tcres-metabox-field-label" for="tcres_hero_title<?php echo esc_attr( $suffix ); ?>">
+				<?php esc_html_e( 'Title', 'tms-core-essentials' ); ?>
+			</label>
+			<textarea
+				class="tcres-hero-editor tcres-wysiwyg"
+				id="tcres_hero_title<?php echo esc_attr( $suffix ); ?>"
+				name="tcres_hero_title"
+				rows="2"><?php echo esc_textarea( $title ); ?></textarea>
 		</div>
 		<?php endif; ?>
 		<?php if ( empty( tcres_option_get( 'hero', 'disable_subtitle' ) ) ) : ?>
@@ -454,6 +470,12 @@ function tcres_hero_render_meta_box( WP_Post $post ): void {
 			'post_id' => (int) $post->ID,
 		)
 	);
+	$title = tcres_field_get(
+		array(
+			'field'   => 'tcres_hero_title',
+			'post_id' => (int) $post->ID,
+		)
+	);
 	$subtitle = tcres_field_get(
 		array(
 			'field'   => 'tcres_hero_subtitle',
@@ -468,7 +490,42 @@ function tcres_hero_render_meta_box( WP_Post $post ): void {
 	);
 	$buttons = tcres_hero_get_buttons( (int) $post->ID, 0 );
 
-	tcres_hero_render_fields( $pretitle, $subtitle, $description, $buttons, 'metabox' );
+	tcres_hero_render_fields( $pretitle, $title, $subtitle, $description, $buttons, 'metabox' );
+}
+
+
+/**
+ * Classic editor only. The block editor has no slot between title and content.
+ */
+function tcres_hero_editor_is_classic(): bool {
+	$screen = function_exists( 'get_current_screen' )
+		? get_current_screen()
+		: null;
+	if ( ! $screen || $screen->base !== 'post' ) return false;
+
+	$post_type = isset( $screen->post_type ) && is_string( $screen->post_type )
+		? $screen->post_type
+		: '';
+	if ( $post_type === '' || ! tcres_hero_covers_post_type( $post_type ) ) return false;
+	if ( ! function_exists( 'use_block_editor_for_post_type' ) ) return true;
+
+	$post = get_post();
+	if ( $post instanceof WP_Post && $post->post_type === $post_type && function_exists( 'use_block_editor_for_post' ) ) :
+		return ! use_block_editor_for_post( $post );
+	endif;
+
+	return ! use_block_editor_for_post_type( $post_type );
+}
+
+
+/**
+ * The normal context is printed under the content.
+ * The classic editor uses its own context, above the editor.
+ */
+function tcres_hero_metabox_context(): string {
+	return tcres_hero_editor_is_classic()
+		? 'tcres_after_title'
+		: 'normal';
 }
 
 
@@ -481,7 +538,7 @@ function tcres_hero_register_meta_box(): void {
 		__( 'Hero', 'tms-core-essentials' ),
 		'tcres_hero_render_meta_box',
 		$post_types,
-		'normal',
+		tcres_hero_metabox_context(),
 		'high'
 	);
 
@@ -493,9 +550,52 @@ function tcres_hero_register_meta_box(): void {
 }
 
 
+/**
+ * Print Hero after the title and before the editor.
+ */
+function tcres_hero_render_after_title( WP_Post $post ): void {
+	if ( ! tcres_hero_editor_is_classic() ) return;
+	if ( ! tcres_hero_covers_post_type( $post->post_type ) ) return;
+
+	$screen = get_current_screen();
+	if ( ! $screen ) return;
+
+	do_meta_boxes( $screen, 'tcres_after_title', $post );
+}
+
+
+/**
+ * Stop a saved order from moving Hero back under the content.
+ *
+ * do_meta_boxes() relocates a box into the context stored for the user.
+ *
+ * @param mixed $order
+ * @return mixed
+ */
+function tcres_hero_exclude_metabox_from_order( $order ) {
+	if ( ! tcres_hero_editor_is_classic() || ! is_array( $order ) ) return $order;
+
+	foreach ( $order as $context => $ids ) :
+		if ( ! is_string( $ids ) ) continue;
+
+		$kept = array();
+		foreach ( explode( ',', $ids ) as $id ) :
+			$id = trim( $id );
+			if ( $id === '' || $id === 'tcres_hero_metabox' ) continue;
+			$kept[] = $id;
+		endforeach;
+
+		$order[ $context ] = implode( ',', $kept );
+	endforeach;
+
+	return $order;
+}
+
+
 function tcres_hero_save_post( int $post_id ): void {
 	$keys = array();
 	if ( empty( tcres_option_get( 'hero', 'disable_pretitle' ) ) ) $keys[] = 'tcres_hero_pretitle';
+	if ( empty( tcres_option_get( 'hero', 'disable_title' ) ) ) $keys[] = 'tcres_hero_title';
 	if ( empty( tcres_option_get( 'hero', 'disable_subtitle' ) ) ) $keys[] = 'tcres_hero_subtitle';
 	if ( empty( tcres_option_get( 'hero', 'disable_description' ) ) ) $keys[] = 'tcres_hero_description';
 
@@ -514,7 +614,7 @@ function tcres_hero_render_term_add_field(): void {
 	?>
 	<div class="form-field tcres-metabox tcres-hero-field">
 		<label class="tcres-metabox-field-label"><?php esc_html_e( 'Hero', 'tms-core-essentials' ); ?></label>
-		<?php tcres_hero_render_fields( '', '', '', array(), 'term' ); ?>
+		<?php tcres_hero_render_fields( '', '', '', '', array(), 'term' ); ?>
 	</div>
 	<?php
 }
@@ -525,6 +625,7 @@ function tcres_hero_render_term_add_field(): void {
  */
 function tcres_hero_render_term_edit_field( $term ): void {
 	$pretitle    = '';
+	$title       = '';
 	$subtitle    = '';
 	$description = '';
 	$buttons     = array();
@@ -533,6 +634,10 @@ function tcres_hero_render_term_edit_field( $term ): void {
 		$raw_pretitle = get_term_meta( (int) $term->term_id, 'tcres_hero_pretitle', true );
 		$pretitle     = is_string( $raw_pretitle )
 			? $raw_pretitle
+			: '';
+		$raw_title = get_term_meta( (int) $term->term_id, 'tcres_hero_title', true );
+		$title     = is_string( $raw_title )
+			? $raw_title
 			: '';
 		$raw_subtitle = get_term_meta( (int) $term->term_id, 'tcres_hero_subtitle', true );
 		$subtitle     = is_string( $raw_subtitle )
@@ -552,7 +657,7 @@ function tcres_hero_render_term_edit_field( $term ): void {
 			<label class="tcres-metabox-field-label"><?php esc_html_e( 'Hero', 'tms-core-essentials' ); ?></label>
 		</th>
 		<td>
-			<?php tcres_hero_render_fields( $pretitle, $subtitle, $description, $buttons, 'term' ); ?>
+			<?php tcres_hero_render_fields( $pretitle, $title, $subtitle, $description, $buttons, 'term' ); ?>
 		</td>
 	</tr>
 	<?php
@@ -562,6 +667,7 @@ function tcres_hero_render_term_edit_field( $term ): void {
 function tcres_hero_save_term( int $term_id ): void {
 	$keys = array();
 	if ( empty( tcres_option_get( 'hero', 'disable_pretitle' ) ) ) $keys[] = 'tcres_hero_pretitle';
+	if ( empty( tcres_option_get( 'hero', 'disable_title' ) ) ) $keys[] = 'tcres_hero_title';
 	if ( empty( tcres_option_get( 'hero', 'disable_subtitle' ) ) ) $keys[] = 'tcres_hero_subtitle';
 	if ( empty( tcres_option_get( 'hero', 'disable_description' ) ) ) $keys[] = 'tcres_hero_description';
 
@@ -592,7 +698,18 @@ add_action( 'init', function (): void {
 
 	if ( ! empty( $post_types ) ) :
 		add_action( 'add_meta_boxes', 'tcres_hero_register_meta_box', 11 );
+		add_action( 'edit_form_after_title', 'tcres_hero_render_after_title', 1 );
 		add_action( 'save_post', 'tcres_hero_save_post' );
+
+		foreach ( $post_types as $post_type ) :
+			$post_type = sanitize_key( (string) $post_type );
+			if ( $post_type === '' ) continue;
+
+			add_filter(
+				'get_user_option_meta-box-order_' . $post_type,
+				'tcres_hero_exclude_metabox_from_order'
+			);
+		endforeach;
 	endif;
 
 	if ( ! empty( $taxonomies ) ) :
@@ -836,9 +953,26 @@ function tcres_hero_render_background_html( int $attachment_id, $image_size, int
 
 
 /**
+ * Hero heading HTML
+ *
+ * Uses the Hero Title field when it has content. Otherwise the post or term title.
+ */
+function tcres_hero_title_html( string $custom, string $fallback ): string {
+	$custom = tcres_clean_wysiwyg_title( $custom );
+	if ( $custom !== '' ) return $custom;
+
+	$fallback = trim( $fallback );
+	if ( $fallback === '' ) return '';
+
+	return esc_html( $fallback );
+}
+
+
+/**
  * Get Hero HTML for the frontend
  *
- * Always includes the post/term title. Posts use the featured image when set
+ * The heading uses the Hero Title field when it has content, otherwise the post or term title
+ * Posts use the featured image when set
  * Terms use Featured image for terms when that module provides one
  * When a featured video is set for the post/term, it is used as the background
  * If an image is also available, it is used as the video poster
@@ -859,9 +993,10 @@ function tcres_hero_get( array $args = array() ): string {
 	$post_id = $context['post_id'];
 	$term_id = $context['term_id'];
 
-	$title          = '';
+	$title           = '';
+	$hero_title      = '';
 	$background_html = '';
-	$pretitle       = '';
+	$pretitle        = '';
 	$subtitle       = '';
 	$description    = '';
 	$buttons        = array();
@@ -871,7 +1006,11 @@ function tcres_hero_get( array $args = array() ): string {
 		$term = get_term( $term_id );
 		if ( ! ( $term instanceof WP_Term ) || is_wp_error( $term ) ) return '';
 
-		$title         = $term->name;
+		$title          = $term->name;
+		$raw_hero_title = get_term_meta( $term_id, 'tcres_hero_title', true );
+		$hero_title     = is_string( $raw_hero_title )
+			? $raw_hero_title
+			: '';
 		$raw_pretitle  = get_term_meta( $term_id, 'tcres_hero_pretitle', true );
 		$pretitle      = is_string( $raw_pretitle )
 			? $raw_pretitle
@@ -901,6 +1040,12 @@ function tcres_hero_get( array $args = array() ): string {
 			tcres_featured_video_id_get( $post_id, 0 )
 		);
 
+		$hero_title = tcres_field_get(
+			array(
+				'field'   => 'tcres_hero_title',
+				'post_id' => $post_id,
+			)
+		);
 		$pretitle = tcres_field_get(
 			array(
 				'field'   => 'tcres_hero_pretitle',
@@ -924,10 +1069,8 @@ function tcres_hero_get( array $args = array() ): string {
 		return '';
 	endif;
 
-	$title = is_string( $title )
-		? trim( $title )
-		: '';
-	if ( $title === '' ) return '';
+	$title_html = tcres_hero_title_html( $hero_title, is_string( $title ) ? $title : '' );
+	if ( $title_html === '' ) return '';
 
 	$pretitle = tcres_clean_wysiwyg_title( $pretitle );
 	$subtitle = tcres_clean_wysiwyg_title( $subtitle );
@@ -985,7 +1128,7 @@ function tcres_hero_get( array $args = array() ): string {
 	if ( $pretitle !== '' ) :
 		$html .= '<' . $pretitle_tag . ' class="pretitle">' . $pretitle . '</' . $pretitle_tag . '>';
 	endif;
-	$html .= '<h1 class="title">' . esc_html( $title ) . '</h1>';
+	$html .= '<h1 class="title">' . $title_html . '</h1>';
 	if ( $subtitle !== '' ) :
 		$html .= '<' . $subtitle_tag . ' class="subtitle">' . $subtitle . '</' . $subtitle_tag . '>';
 	endif;

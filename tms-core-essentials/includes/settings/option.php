@@ -652,6 +652,7 @@ function tcres_settings_get_defaults(): array {
 			array(
 				'enable'              => false,
 				'disable_pretitle'    => false,
+				'disable_title'       => true,
 				'disable_subtitle'    => false,
 				'disable_description' => false,
 				'disable_buttons'     => false,
